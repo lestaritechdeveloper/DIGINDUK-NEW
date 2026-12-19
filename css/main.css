@@ -1,0 +1,14 @@
+/* ========================================================
+   DIGINDUK — MASTER STYLESHEET
+   Modular CSS Architecture
+   ======================================================== */
+
+@import 'variables.css';
+@import 'base.css';
+@import 'layout.css';
+@import 'components.css';
+@import 'modals.css';
+@import 'pages/login.css';
+@import 'pages/dashboard.css';
+@import 'pages/mobilitas.css';
+@import 'pages/laporan.css';

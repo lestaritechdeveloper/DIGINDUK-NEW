@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="UTF-8"/>
+<script>try{if(localStorage.getItem('dn_perf')==='lite')document.documentElement.setAttribute('data-perf','lite');}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover"/>
+<meta name="mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="DigiNduk"/>
+<link rel="manifest" href="manifest.webmanifest"/>
+<link rel="apple-touch-icon" href="favicon.svg"/>
+<meta name="theme-color" content="#007aff" media="(prefers-color-scheme: light)"/>
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"/>
+<meta name="description" content="DigiNduk — Sistem Informasi Kependudukan Desa. Kelola data penduduk, kartu keluarga, dan peristiwa kependudukan secara digital."/>
+<title>DigiNduk — Sistem Informasi Kependudukan Desa</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMTUlIiB5MT0iMCUiIHgyPSI4NSUiIHkyPSIxMDAlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMDA3YWZmIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjNTg1NmQ2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiByeD0iMjIiIGZpbGw9InVybCgjZykiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTMsMTMpIHNjYWxlKDAuMDAyNzMxKSIgZmlsbD0iI2ZmZiI+PHBhdGggZD0iTTE2NTYyLjU0IDIyMDY2LjIyYzEuNDIsLTcwNy42NiAtMzQuOTEsLTExNzUuMDggLTMzOS42MiwtMTcyOS40NSAtMTA4Mi41NCwtMTk2OS40NyAtNDE2Ny4zNywtMTk4OS44NCAtNTI4OS4zOCw3LjgzIC0yOTMuNTksNTIyLjc1IC0zMzYuNCwxMDUwLjY0IC0zMzQuMDYsMTcyMS42MiAyLjQsNjg1LjYzIC04LjY5LDEzNzUuMjkgMC4xMiwyMDYwLjI0IC04OTAuMDMsLTE5MCAtMTg3NC4zLC02NDYuOTkgLTI2MTAuNjksLTEwMzYuNzIgLTIyNTYuMzksLTExOTQuMTggLTQxNTkuNTIsLTI5NTMuMzggLTUyNzEuOSwtNTQ3NS43MyAtNDE3LjgxLC05NDcuMzggLTE1MC4zNiwtMTAwMy43NiAtODExLjYxLC0xMDEwLjI4IC03NjYuMDcsLTcuNTYgLTc1NS4yNSwtNjQgLTQ0NS4yNSw5ODIuMzkgMzk2LjExLDEzMzcuMTIgMTM0Mi41MywzMDAzLjI1IDIyNDkuMDIsNDA0NS4xOCAzMTEuMTgsMzU3LjY5IDk3Mi4zMiwxMDc2LjA1IDEzMTMuMjcsMTM2Ny4zOCAzMDcuMTgsMjYyLjQ4IDYzNS4xOCw1NTEuMDcgOTc2LjkxLDgwMC44MSA1MjU3LjAxLDM4NDEuOTEgMTE1ODguMzMsMzQ3My44NSAxNjI5OC45OSwtODAzLjMzIDQ1Ni44MiwtNDE0Ljc4IDg4OC40NywtODk3LjkyIDEyODYuMDMsLTEzOTQuNzMgMzk0LjQ0LC00OTIuOTEgMTE4MC4zNiwtMTU5Ny42MSAxMzkwLjU3LC0yMTg2LjY4IC0yMjYuMDksLTY3LjA1IC00MzQuMTIsLTEzNi4zNiAtNjU2LjQ5LC0yMTEuNzcgLTU0OC41NSwtMTg1Ljk5IC00MTUuODUsLTEzMy40MyAtOTc2LjY4LDU4My4zNCAtMjI5LjY2LDI5My41MyAtNTQ4LjE1LDY1OS4yMSAtODEwLjQ2LDkwOCAtODEuNDcsNzcuMjcgLTE0My45NCwxMzYuMTggLTIyNy45OSwyMDkuMzQgLTQwMS4zNCwzNDkuMzYgLTY2Mi43Niw2MTMuMDEgLTExNDkuNTcsOTc3LjMgLTMzNC43MSwyNTAuNDYgLTYyOS4xNiw0NzIuOTkgLTEwMDYuOTEsNzExLjI4IC04NjQuNzksNTQ1LjUxIC0yNjE0Ljk1LDE0NDEuMjkgLTM1ODEuNjgsMTU0MC45OSAtMjAuNCwtNjc4Ljc1IC0zLjk3LC0xMzg1LjUgLTIuNjIsLTIwNjcuMDF6Ii8+CiAgIDxwYXRoIGQ9Ik0xMDI3OS4yNCAxMDc5NS40OGMyODUuMjYsLTE5NC43IDU2MC40OCwtNDA3LjY0IDg2My4yOCwtNjE1LjU2bDE3MzEuOTUgLTEyMTAuMTljMTUwLjk5LC0xMDguOTkgMjY2LjU4LC0xOTEuMjQgNDI2LjA3LC0zMDIuMDIgMTIyLjk3LC04NS40MSAzMTYuMDksLTIzMS44MiA0MzQuMDYsLTI4OC4zNWw4NzYuOTUgNjAyLjkxYzcwOC40Niw0NzEgMTQ0OC43OSwxMDQwLjI5IDIxMzEuOTksMTUwOS4xMiAxMzQuMjYsOTIuMTMgMjk4LjkzLDIyNi43OSA0MjUuMTYsMjk4Ljg4bDIuOTIgNDkyNC43NmMxNjcuNTksLTQ2LjYzIDMwNS4yNCwtMTIwLjg4IDUwOCwtMTYzLjIyIDIxOC44MiwtNDUuNjkgMzg2LjkxLC0yMS44MiA1OTEuNjIsLTQzLjU0IDEwLjczLC0xMjczLjEgMzAuMTgsLTI5MTQuOTEgLTAuMjgsLTQxNDUuOCAyNDcuMTYsMTE4Ljk4IDQ3NS4zLDMyMi41NSA3MDguMTMsNDIwLjMzIDkzLjE3LC05Ny43IDY1NS4wNiwtMTA2Ni4xMyA2NzQuMDEsLTExODAuMTYgLTEyMS44OSwtNjMuNzUgLTI1NS40OCwtMTY5LjMxIC0zNzYuMTcsLTI1NS45NGwtNDA3MC4wNiAtMjg5My42M2MtMTcxLjc0LC0xMjIuNTYgLTEzOTEuOTIsLTEwMTguMTMgLTE0NzIuODgsLTEwMTguOTMgLTYyLjM3LC0wLjYzIC0zNzE0Ljk1LDI1ODQuNTUgLTQ0NTYuMjEsMzEzMy42MmwtMTEwMy44NSA3ODkuOGMtMTI0LjE5LDg2LjM1IC0yNTUuNDEsMTYwLjI3IC0zNTcuMiwyNTguMTkgMjQuMTYsMTUyLjkzIDUzOC4zNSw5NjIuOTMgNjQ2LjQzLDExNjEuMDQgMjA3LjEzLC02My44MSA1MjcuNDksLTMyMS41IDc0MS43NywtNDE3Ljg0bC00LjUxIDIwMDYuNjcgLTEwMjguODkgLTY4My45MmMtMTQyOC44NiwtOTEyLjcxIC0xMDU5LjMzLC0xMDU3LjgyIC0xNzEzLjY3LC01NDQuMzVsLTE5ODAuNjIgMTUxNS45NWMtMjEwLjYyLDE2My44NSAtNDM0LjM2LDM1MC43NiAtNjQ4LjM1LDQ4OS4zNyAtNS44MywxMTIwLjc0IC0yOS43MiwyNjYxLjA3IDIuMzcsMzY5NC4xMyAxNzQuOTMsLTYzLjI5IDQ1NS4wNCwtMjQ5Ljg4IDY1OS4xOCwtMzUzLjU4IDE4My42LC05My4yNiA1NjAuNSwtMjE5LjYzIDY5Mi4wNSwtMzExLjg1IDEuMjYsLTc2Mi44MSAtMjEuMTksLTE4NzYuOTMgNS40NSwtMjU0NC43NiAxMjEuNTMsLTQ3LjQgMTExNC4wNCwtODA2Ljc3IDEyOTYuMDcsLTk0Ni44OSAxMjYuNjQsLTk3LjQ4IDI5Mi43NSwtMjM0LjE2IDQxMi45LC0zMTEuNDQgMTIwLjc2LDU4LjI5IDI2Ni41OSwxODguMDMgMzk5LjY4LDI3Ni43M2wxMjEzLjA5IDg0Ni4zIDMuNDMgMTA4Ni44MmM4NTguNDMsLTExMi4zNSA5NTMuMDIsLTcyLjYyIDE3NjYuMzEsOTguODFsLTAuMTggLTQ4ODEuNDZ6Ii8+CiAgIDxwYXRoIGQ9Ik0yNjA4OC44MiAxNjkzOC4yN2MtNzAuMzMsMzI2LjY5IC00MTQuNjgsNjE3LjQ0IC04MzcuNzksNTQ2LjMgLTg3Ny4yNywtMTQ3LjUgLTYyOC42MSwtMTU3MS41MyAzMDUuNjIsLTEzODEuMDUgMzU1Ljk0LDcyLjU1IDYyMy4yNiw0MTEuNjYgNTMyLjE3LDgzNC43NXptLTExNjE1Ljk0IC0xNDQ4MC42MmMtMjk3LjgzLDkxMS44MSAtMTY4NS44NSw0OTUuNDQgLTEzODcuMjksLTQ0Ni4zOCAyNzUuNDcsLTg2OS4wMiAxNjg4LjkxLC00NzcuMDIgMTM4Ny4yOSw0NDYuMzh6bTgyMC4yNSAtNzQxLjg0Yy0zMDcuNDYsLTc5NS42MiAtMTA1Mi42MiwtMTIxMC44OSAtMTgyNC43MSwtMTA0NC41MSAtMTc2MS4xNywzNzkuNDkgLTE2NzcuOTUsMjkwMi4wMyA2NS4wNywzMTU0LjM2IDgyMS4xOCwxMTguODcgMTUwMS44MSwtMzQ1LjkgMTc2OC42MiwtMTEwMS44OSA2NDYsMzMuNDUgMTY2OS45OCwzMzYuOTQgMjI0Ny41NSw1NTQuODEgMTI5OC41Niw0ODkuODEgMjUxMy42NCwxMTgyLjE0IDM1MzkuNjEsMjA1MS40MiA3OC4zLDY2LjM1IDEwNy4zNiwxMDEuNjggMTg2LjcxLDE2Mi42Mmw4ODEuODEgODY2LjEyYzEwMi44MiwxMTcuOTkgMjA3LjY0LDI1OC44MyAzMTUuODcsMzgzLjUgNzgzLjA2LDkwMi4wNSAxNTk2LjA0LDI0MjAuMTcgMTk3NS43OCwzNjE1LjkgMjMyLDczMC40OSA0MjEuNDEsMTQ3OS41NCA1MDIuOTgsMjI5Ni42MSA1MC44LDUwOC45MSAxMzkuMTksMjI1OC4zMyAtMjQuNzQsMjY1Ny45OCAtNjUuNzUsNzcuODEgLTQzMi4yNywxMjYuMDEgLTc4My4wNiw2MTUuMTMgLTY5MS41NCw5NjQuMjQgLTQyLjM5LDI0NTcuMDIgMTI0NC41OCwyNDI1LjMzIDE3ODkuMTUsLTQ0LjA2IDIxMTAuMjUsLTI0OTcuMjQgNTUyLjg4LC0zMDM3LjIgMzQ3Ljc3LC0zNDIyLjE0IC02NzQuNDcsLTY4MTEuMTIgLTI3ODAuNDQsLTkyOTAuMjkgLTE1MTQuMjksLTE3ODIuNjMgLTMxNjAuNDEsLTI5MTguNjUgLTU0MTAuMDcsLTM3MzguNTggLTExNjYuNzIsLTQyNS4yNCAtMTQ3Ni4wNiwtMzUyLjk2IC0yNDU4LjQ0LC01NzEuMzF6Ii8+CiAgIDxwYXRoIGQ9Ik05NjEuMzEgMTQwNTMuOGMtOTguMzksLTg4OC45MiAxMTk4LjczLC05ODYuNjIgMTI5OS41NCwtMTc0Ljk4IDEwOC45MSw4NzYuODQgLTEyMDYuNDIsMTAxNi4zOSAtMTI5OS41NCwxNzQuOTh6bTEwNTExLjMxIC0xMTMzMy45M2MtNDAuMTUsLTM5NC4xMiAtMzkuNTgsLTU3My40MyAyLC05NjcuMjYgLTEyNzEuNTgsMTI4Ljc1IC0yOTkzLjQ0LDgxNy4xNyAtMzkzNS4zOSwxMzU3LjM0IC01MzIuNzIsMzA1LjQ5IC0xODQwLjk3LDExMzcuODUgLTIyOTcuODksMTYzNC40MiAtMTA5LjU3LDExOS4wOCAtMjMyLjc2LDIwMi45NyAtMzU0LjM5LDMxNi4xNiAtNDE5LjEzLDM5MC4wMyAtMTE4OC41LDEzMDIuNSAtMTUwOC42NSwxNzgzLjYyIC0zNTQuNyw1MzMuMDMgLTY2Ni41NSwxMDIxLjYzIC05NzQuODYsMTY0Ny41NCAtNTI5Ljg1LDEwNzUuNiAtOTIxLjYyLDIyODcuMTcgLTExMDMuMDYsMzQ5Ny40OCAtMTQuNTQsOTcuMDcgLTI4LjI4LDE4OC4yOSAtMzkuODcsMjg3LjUxbC0zNi4wNCAyMjUuNzljLTEuNjcsNS4wMiAtOC4zNSwyNS40IC05LjY3LDIxLjE5IC0xLjM0LC00LjI1IC02LjI1LDE0LjUgLTEwLjQ4LDIxLjEzIC0xNzAuODMsODUuNjMgLTI4MS42NSwxMDUuOTEgLTQ0Mi44MiwyMTguODYgLTk5LjkyLDcwIC0yNzAuNjQsMjM5LjU2IC0zMzYuMjgsMzM1LjI3IC0xODAuMzQsMjYyLjk0IC0zMTAuODEsNjQxLjIyIC0yNjQuMjgsMTAzNy4yNSA4MC44MSw2ODcuNjUgNjEyLjg2LDEyNTcuOTggMTMzNS4zLDEzMDEuMTMgMTYzOS44Myw5Ny45MiAyMTgyLjU5LC0yMTE3LjYgNzE0LjY1LC0yODI0Ljk3IDAuNzcsLTUxMS40OCAyNTEuMjQsLTE1MTcuMzEgNDAwLjAyLC0xOTkyLjU0IDExOTAuMjMsLTM4MDEuOTkgNDA5OC45NiwtNjU1MC4zMyA3ODk4Ljk3LC03NjU2Ljk1IDE2NS40NSwtNDguMTkgODg3LjM3LC0xOTYuMjkgOTYyLjc0LC0yNDIuOTd6Ii8+CiAgIDxwYXRoIGQ9Ik0xMTYzNi45MSAxNjczNC4zMmM3MC4yOCwxMDcyLjA3IDg4NC41OSwxOTUyLjkzIDIwMTAuNjQsMTkxOC4zIDEwNDIuNDksLTMyLjA0IDE5MDMuMDgsLTkzNC40MSAxODc5LjUyLC0yMDM0Ljk3IC0yMy4wNCwtMTA3NS44MSAtOTIyLjg3LC0xOTY5LjM0IC0yMDI2Ljg2LC0xOTE3LjY0IC0xMDEwLjc1LDQ3LjMzIC0xOTM0Ljk3LDk0MS4xNSAtMTg2My4zLDIwMzQuMzF6Ii8+CiAgIDxwYXRoIGQ9Ik0yMTA3MS43MSAxNTUwNy4zOGMtMzY3LjM2LC03MS45IC02ODQuODIsLTQwOS43NSAtODIyLjksLTY4Mi44NSAtMzg0LjEzLC03NTkuNjggLTQxLjM0LC0xNjYzLjUyIDM4OC4wNiwtMjMxOC43NCAxNjAuMjYsLTI0NC41NSA0NjQuNCwtNjUxLjYgNzAyLjI1LC04MTguNDUgMjEwLjE3LDE3OS41NyA1NDAuNzUsNTkwLjQxIDY4OS44Niw4MzEuOTYgNDk1LjY0LDgwMi45MSA5MzguMDksMjAzOC45MSA3Ni4zNCwyNzM3Ljk3IC05OC43NCw4MC4xIC0zNTUuMTEsMjYxLjI0IC01MTYuNTcsMjQ0LjIyIC0wLjcyLC00MzQuNTMgLTYwLjUyLC0zMjYuNDcgMzA2LjE0LC02ODcuOTYgMTgyLjAxLC0xNzkuNDYgNDgyLjEyLC00MjYuNDEgNDE3Ljg3LC02MTQuMDUgLTIzMi42NiwtMzc4LjI3IC01NDIuMDMsMTQzLjY1IC03MzkuMzcsMjY5LjI5IDMuMDMsLTE4NS43IDE2LjQ3LC03NzkuNzQgLTEzLjIsLTkyOSAtNDkuMDYsLTI0Ni43OCAtNDQ5LjI1LC0yODUuMDYgLTQ2Ny44NywxMDQuMDkgLTI5LjAyLDYwNi41IDMuNDYsMTI0Ny44MiAtMjAuNjEsMTg2My41MnptNTMzLjg0IDc4My4yNGMzMjkuMjcsLTEyNS42NyA1MTkuODEsLTE1MC41MyA4MDAuODksLTM1My4wNiAxNDI1LjY1LC0xMDI3LjIxIDkyNC40LC0yODA3LjAzIDY2LjQzLC00MDM2Ljk3IC0xNzMuNTQsLTI0OC43NyAtOTA4LjYsLTExNDMuOCAtMTE1OC4xNywtMTEyOS43MiAtMTAzLjE0LDUuODMgLTI3Ni44LDE3OC4xOCAtMzQzLjQsMjM0LjkxbC0yOTIuNjcgMjg5LjMzYy01MTEuOTgsNTQxLjYgLTEwNzguOTUsMTQ2My45NyAtMTIzOS4zNywyMjAxLjAyIC0yMTYuMDEsOTkyLjM0IDQ3LjM0LDE2OTQuNzEgNjg5LjIxLDIzMjIuMDUgMzIxLjA5LDMxMy44MSA4MTMuMzUsNDA3LjE4IDkzNi4wNyw0NzkuMDkgNDMuMzgsNTU4LjEzIC0zMy4xMywxMjgzLjc5IC01NS4yNywxODM2LjQzbDY1MC43OCAzMDUuNCAtNTQuNSAtMjE0OC40OHoiLz4KICAgPHBhdGggZD0iTTE2NzI5Ljc2IDIwMjM1LjIyYzU3LjIyLDExNC4yMiAxMTIuOTYsMjE4LjMxIDE1Ni41LDMzOS4yNCA5Mi42MywyNTcuMjggMTYzLjI2LDUwOC45MiAxOTEuNzcsNzk1Ljk2IDYxLjE2LDYxNiA0LjksMTMzNy40MiAyMC4wMiwxOTY5LjE1IDQ4My4wOCw3Ljk3IDMxNDAuMDIsLTEzOTAuOTYgMzI0NC43LC0xNjIyLjk5IDM0LjYsLTU0Mi4xNSAtNTguNTQsLTk2OS4wNiAtMjk4LjE0LC0xMzU2LjI4IC03MTIuNDgsLTExNTEuMzkgLTI0OTguMzIsLTEyODUuNDggLTM0ODkuNDEsLTQ1MC4xNWwxNzQuNTYgMzI1LjA3eiIvPgogICA8cGF0aCBkPSJNMTAwNTcuNTQgMjMzMzcuODhjMTI2LjUyLC0xMDM1LjU0IC0yNDYuMiwtMTg4Ni4zNSAzNzkuODgsLTMxMTIuNjEgNTUuNDksLTEwOC42OCAxNDMuODksLTIxMC4yIDE3NS4zMSwtMzE1LjEyIC01MDAuNzUsLTU1NS43NSAtMTc1Mi4xNywtNjc2LjkgLTI1NzAuOTgsLTMzMi4wMyAtNzIxLjA2LDMwMy42OSAtMTI2NC45LDk5OC42OSAtMTIzMiwyMDUxLjA2IDEwOC4wNCwxMjIuMDkgNTYyLjIsMzk3Ljg0IDczNC42Nyw1MDkuNDUgMjUwLjQzLDE2Mi4wNiA1MDkuMTcsMzA3LjU1IDc5MC4zNyw0NjEuOTcgMzc4Ljk0LDIwOC4xMSAxMzE1LjM2LDY1OS43IDE3MjIuNzUsNzM3LjI4eiIvPgogICA8cGF0aCBkPSJNMTY1OTMuNDQgMTc5MjguOWMxMjguMjIsNzUzLjczIDgzMS45NSwxNDA3LjA3IDE3NDMuNjQsMTI1Ny4wNSA3NDAuMTUsLTEyMS44MiAxNDAxLjIzLC04NzAuNTcgMTI0Ni44NiwtMTc3NS4yOCAtMTI5LjkzLC03NjEuNDYgLTgyOC4yNSwtMTQxNi42IC0xNzUxLjI4LC0xMjcwLjI3IC03NDcuNzYsMTE4LjUzIC0xMzk0LjMyLDg3Ni43IC0xMjM5LjIyLDE3ODguNXoiLz4KICAgPHBhdGggZD0iTTc1NjUuMzcgMTc4NDEuNDljNzIuODUsNzc5LjM0IDgwMS4yNSwxNDQ0LjYxIDE2NzMuMjMsMTM1NC4xMiA3NjQuOTEsLTc5LjM2IDE0NTIuMDcsLTgxMiAxMzQxLjMsLTE2OTcuMiAtOTguNzIsLTc4OC44OCAtNzcyLjU0LC0xNDc0LjI5IC0xNjc2LjYxLC0xMzcxLjAxIC03ODguNTgsOTAuMDggLTE0MjIuMDIsODE0LjM5IC0xMzM3LjkyLDE3MTQuMDl6Ii8+PC9nPgo8L3N2Zz4="/>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Barlow:wght@400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/main.css"/>
+<script>
+  try {
+    if (localStorage.getItem('dn_theme') === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  } catch (e) {}
+</script>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login-screen">
+  <main class="lp-page">
+    <div class="lp-actions" aria-label="Pengaturan tampilan">
+      <button class="lp-theme" id="lp-theme-toggle" type="button" aria-pressed="false" aria-label="Aktifkan mode gelap">
+        <svg class="lp-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="lp-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="lp-theme lp-perf" id="lp-perf-toggle" type="button" onclick="togglePerf()" aria-pressed="false" aria-label="Mode Hemat Performa" title="Mode Hemat Performa: nonaktif">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+      </button>
+    </div>
+    <section class="lp-hero">
+      <header class="lp-brand">
+        <svg class="lp-logo" viewBox="3399 3399 20294 20294" fill="#fff" aria-hidden="true">
+          <g transform="translate(3386 3386) scale(.75)">
+            <path d="M16562 22066c1-708-35-1175-340-1729-1082-1970-4167-1990-5289 8-294 523-336 1051-334 1722 2 685-9 1375 0 2060-890-190-1874-647-2611-1037-2256-1194-4159-2953-5272-5476-418-947-150-1004-812-1010-766-8-755-64-445 982 396 1337 1343 3003 2249 4045 311 358 972 1076 1313 1367 307 263 635 551 977 801 5257 3842 11588 3474 16299-803 457-415 888-898 1286-1395 394-493 1180-1598 1391-2187-226-67-434-136-657-212-548-186-416-133-977 584-230 293-548 659-810 908-81 77-144 136-228 209-401 349-663 613-1150 977-335 250-629 473-1007 711-865 546-2615 1442-3582 1541-20-679-4-1386-2-2067z"/>
+            <path d="M10279 10795c285-195 560-408 863-616l1732-1210c151-109 267-191 426-302 123-85 316-232 434-288l877 603c708 471 1449 1040 2132 1509 134 92 299 227 425 299l3 4925c168-47 305-121 508-163 219-46 387-22 592-44 11-1273 30-2915 0-4146 247 119 475 323 708 420 93-97 655-1066 674-1180-122-64-255-169-376-256l-4070-2894c-172-122-1392-1018-1473-1019-62-1-3715 2585-4456 3134l-1104 790c-124 86-255 160-357 258 24 153 538 963 646 1161 207-64 528-322 742-418l-5 2007-1029-684c-1429-913-1059-1058-1714-544l-1980 1516c-211 164-434 351-648 489-6 1121-30 2661 2 3694 175-63 455-250 659-353 184-93 561-220 692-312 1-763-21-1877 5-2545 122-47 1114-807 1296-947 127-97 293-234 413-311 121 58 267 188 400 277l1213 846 3 1087c858-112 953-73 1766 99z"/>
+            <path d="M26089 16938c-70 327-415 617-838 546-877-147-628-1571 306-1381 356 73 623 412 532 835zm-11616-14481c-298 912-1686 496-1387-446 275-869 1689-477 1387 446zm820-742c-307-795-1053-1211-1825-1044-1761 379-1678 2902 65 3154 821 119 1502-346 1769-1102 646 34 1670 337 2248 555 1298 490 2513 1182 3539 2051 78 66 107 102 187 163l882 866c103 118 208 259 316 383 783 902 1596 2421 1976 3616 232 730 421 1480 503 2297 51 509 139 2258-25 2658-66 78-432 126-783 615-692 964-42 2457 1245 2425 1789-44 2110-2497 553-3037 348-3422-674-6811-2780-9290-1515-1783-3161-2919-5411-3739-1166-425-1476-353-2458-571z"/>
+            <path d="M961 14054c-98-889 1199-987 1300-175 109 877-1206 1016-1300 175zm10511-11334c-40-394-40-573 2-967-1272 129-2993 817-3935 1357-533 306-1841 1138-2298 1635-110 119-233 203-354 316-419 390-1189 1302-1509 1784-355 533-666 1021-975 1647-530 1076-921 2287-1103 3497-15 97-28 188-40 288l-36 225c-2 5-8 25-10 21-1-4-6 15-10 21-171 86-282 106-443 219-100 70-271 240-336 335-180 263-311 641-264 1037 81 688 613 1258 1335 1302 1640 98 2183-2118 715-2825 1-511 251-1517 400-1993 1190-3802 4099-6550 7899-7657 165-48 887-196 963-243z"/>
+            <path d="M11637 16734c70 1072 885 1953 2011 1918 1042-32 1903-934 1880-2035-23-1076-923-1969-2027-1918-1011 48-1935 942-1864 2035z"/>
+            <path d="M21072 15507c-367-72-685-410-823-683-384-760-41-1663 388-2318 160-245 464-652 702-819 210 180 541 591 690 832 496 803 938 2039 76 2738-99 80-355 261-517 244-1-434-60-326 307-688 182-179 482-426 418-614-233-378-542 144-739 269 3-186 16-780-13-929-49-247-449-285-468 104-29 607 3 1248-20 1864zm534 783c329-125 520-150 801-353 1425-1027 924-2807 66-4037-173-249-908-1144-1158-1130-103 6-277 178-343 235l-293 289c-512 542-1079 1464-1239 2201-216 993 47 1695 689 2322 321 314 813 408 936 479 44 558-33 1284-55 1837l650 305z"/>
+            <path d="M16730 20235c57 114 113 218 156 339 93 257 163 509 192 796 61 616 5 1337 20 1969 483 8 3140-1391 3245-1623 34-542-59-969-298-1356-712-1151-2498-1285-3489-450z"/>
+            <path d="M10058 23338c126-1036-247-1886 380-3113 55-109 144-210 175-315-501-556-1752-677-2571-332-721 304-1265 999-1232 2051 108 122 562 398 735 509 250 162 509 308 790 462 379 208 1315 660 1723 738z"/>
+            <path d="M16593 17929c128 754 832 1407 1744 1257 740-122 1401-871 1247-1775-130-762-828-1417-1751-1270-748 118-1394 876-1240 1788z"/>
+            <path d="M7565 17841c73 780 801 1445 1673 1354 765-79 1452-812 1342-1697-99-789-773-1474-1677-1371-789 90-1422 814-1338 1714z"/>
+          </g>
+        </svg>
+        <div>
+          <h1 class="lp-brand-name">DIGINDUK</h1>
+          <p class="lp-brand-sub">Sistem Informasi Kependudukan Desa</p>
+        </div>
+      </header>
+      <p class="lp-welcome"><span class="lp-welcome-small">Selamat datang,</span><span class="lp-welcome-name">DESA LESTARI</span></p>
+      <aside class="lp-note" aria-label="Tentang sistem ini">
+        <strong>Perlu diketahui dari sistem ini:</strong>
+        <ol>
+          <li>Dikembangkan secara mandiri <b>tanpa dibiayai</b> anggaran manapun</li>
+          <li>Ide, konsep, alur, dan eksekusi awal <b>dilakukan sendirian</b> oleh pengembang</li>
+        </ol>
+      </aside>
+    </section>
+    <section class="lp-card" aria-labelledby="lp-login-heading">
+      <h2 class="lp-title" id="lp-login-heading">Log In</h2>
+      <div class="lp-field">
+        <label class="lp-label" for="l-user">Email</label>
+        <div class="lp-shell">
+          <span class="lp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.6"/><path d="M15.6 8.6V13c0 1.6 1 2.6 2.3 2.6 1.4 0 2.3-1.3 2.3-3.6A8.2 8.2 0 1 0 16.2 19"/></svg></span>
+          <input class="lp-input" id="l-user" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false">
+        </div>
+      </div>
+      <div class="lp-field">
+        <label class="lp-label" for="l-pass">Password</label>
+        <div class="lp-shell">
+          <span class="lp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="8.5" cy="15.5" r=".7" fill="currentColor"/><circle cx="12" cy="15.5" r=".7" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".7" fill="currentColor"/></svg></span>
+          <input class="lp-input" id="l-pass" type="password" autocomplete="current-password">
+          <button class="lp-toggle" id="lp-toggle-pw" type="button" aria-pressed="false" aria-label="Tampilkan password">
+            <svg class="lp-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            <svg class="lp-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18M10.6 5.2A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4M6.5 6.6C3.7 8.4 2 12 2 12s3.6 7 10 7c1.6 0 3-.4 4.3-1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>
+          </button>
+        </div>
+      </div>
+      <button class="lp-btn" id="l-btn" type="button" onclick="doLogin()">
+        <span class="lp-spin" aria-hidden="true"></span>
+        <span id="l-btn-label">Masuk</span>
+        <svg class="lp-arrow" viewBox="0 0 66 66" fill="none" stroke="url(#lp-g)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <defs><linearGradient id="lp-g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f74f0"/><stop offset="1" stop-color="#5a4fd6"/></linearGradient></defs>
+          <path d="M5 33h32M25 19l14 14-14 14"/><path d="M45 11c15 4 15 40 0 44"/>
+        </svg>
+      </button>
+      <div class="lp-err" id="l-err" role="alert" aria-live="polite"></div>
+    </section>
+    <footer class="lp-dev">Developed by <strong>ADITYA FRILLY HERMAWAN</strong></footer>
+  </main>
+</div>
+
+<div id="sb-overlay" onclick="closeSB()"></div>
+
+<!-- APP -->
+<div id="app">
+  <aside id="sidebar">
+    <div class="sb-brand">
+      <div class="sb-icon">
+        <svg viewBox="0 0 27093.32 27093.32" style="width:22px;height:22px"><g fill="#fff"><path d="M16562.54 22066.22c1.42,-707.66 -34.91,-1175.08 -339.62,-1729.45 -1082.54,-1969.47 -4167.37,-1989.84 -5289.38,7.83 -293.59,522.75 -336.4,1050.64 -334.06,1721.62 2.4,685.63 -8.69,1375.29 0.12,2060.24 -890.03,-190 -1874.3,-646.99 -2610.69,-1036.72 -2256.39,-1194.18 -4159.52,-2953.38 -5271.9,-5475.73 -417.81,-947.38 -150.36,-1003.76 -811.61,-1010.28 -766.07,-7.56 -755.25,-64 -445.25,982.39 396.11,1337.12 1342.53,3003.25 2249.02,4045.18 311.18,357.69 972.32,1076.05 1313.27,1367.38 307.18,262.48 635.18,551.07 976.91,800.81 5257.01,3841.91 11588.33,3473.85 16298.99,-803.33 456.82,-414.78 888.47,-897.92 1286.03,-1394.73 394.44,-492.91 1180.36,-1597.61 1390.57,-2186.68 -226.09,-67.05 -434.12,-136.36 -656.49,-211.77 -548.55,-185.99 -415.85,-133.43 -976.68,583.34 -229.66,293.53 -548.15,659.21 -810.46,908 -81.47,77.27 -143.94,136.18 -227.99,209.34 -401.34,349.36 -662.76,613.01 -1149.57,977.3 -334.71,250.46 -629.16,472.99 -1006.91,711.28 -864.79,545.51 -2614.95,1441.29 -3581.68,1540.99 -20.4,-678.75 -3.97,-1385.5 -2.62,-2067.01z"/>
+   <path d="M10279.24 10795.48c285.26,-194.7 560.48,-407.64 863.28,-615.56l1731.95 -1210.19c150.99,-108.99 266.58,-191.24 426.07,-302.02 122.97,-85.41 316.09,-231.82 434.06,-288.35l876.95 602.91c708.46,471 1448.79,1040.29 2131.99,1509.12 134.26,92.13 298.93,226.79 425.16,298.88l2.92 4924.76c167.59,-46.63 305.24,-120.88 508,-163.22 218.82,-45.69 386.91,-21.82 591.62,-43.54 10.73,-1273.1 30.18,-2914.91 -0.28,-4145.8 247.16,118.98 475.3,322.55 708.13,420.33 93.17,-97.7 655.06,-1066.13 674.01,-1180.16 -121.89,-63.75 -255.48,-169.31 -376.17,-255.94l-4070.06 -2893.63c-171.74,-122.56 -1391.92,-1018.13 -1472.88,-1018.93 -62.37,-0.63 -3714.95,2584.55 -4456.21,3133.62l-1103.85 789.8c-124.19,86.35 -255.41,160.27 -357.2,258.19 24.16,152.93 538.35,962.93 646.43,1161.04 207.13,-63.81 527.49,-321.5 741.77,-417.84l-4.51 2006.67 -1028.89 -683.92c-1428.86,-912.71 -1059.33,-1057.82 -1713.67,-544.35l-1980.62 1515.95c-210.62,163.85 -434.36,350.76 -648.35,489.37 -5.83,1120.74 -29.72,2661.07 2.37,3694.13 174.93,-63.29 455.04,-249.88 659.18,-353.58 183.6,-93.26 560.5,-219.63 692.05,-311.85 1.26,-762.81 -21.19,-1876.93 5.45,-2544.76 121.53,-47.4 1114.04,-806.77 1296.07,-946.89 126.64,-97.48 292.75,-234.16 412.9,-311.44 120.76,58.29 266.59,188.03 399.68,276.73l1213.09 846.3 3.43 1086.82c858.43,-112.35 953.02,-72.62 1766.31,98.81l-0.18 -4881.46z"/>
+   <path d="M26088.82 16938.27c-70.33,326.69 -414.68,617.44 -837.79,546.3 -877.27,-147.5 -628.61,-1571.53 305.62,-1381.05 355.94,72.55 623.26,411.66 532.17,834.75zm-11615.94 -14480.62c-297.83,911.81 -1685.85,495.44 -1387.29,-446.38 275.47,-869.02 1688.91,-477.02 1387.29,446.38zm820.25 -741.84c-307.46,-795.62 -1052.62,-1210.89 -1824.71,-1044.51 -1761.17,379.49 -1677.95,2902.03 65.07,3154.36 821.18,118.87 1501.81,-345.9 1768.62,-1101.89 646,33.45 1669.98,336.94 2247.55,554.81 1298.56,489.81 2513.64,1182.14 3539.61,2051.42 78.3,66.35 107.36,101.68 186.71,162.62l881.81 866.12c102.82,117.99 207.64,258.83 315.87,383.5 783.06,902.05 1596.04,2420.17 1975.78,3615.9 232,730.49 421.41,1479.54 502.98,2296.61 50.8,508.91 139.19,2258.33 -24.74,2657.98 -65.75,77.81 -432.27,126.01 -783.06,615.13 -691.54,964.24 -42.39,2457.02 1244.58,2425.33 1789.15,-44.06 2110.25,-2497.24 552.88,-3037.2 347.77,-3422.14 -674.47,-6811.12 -2780.44,-9290.29 -1514.29,-1782.63 -3160.41,-2918.65 -5410.07,-3738.58 -1166.72,-425.24 -1476.06,-352.96 -2458.44,-571.31z"/>
+   <path d="M961.31 14053.8c-98.39,-888.92 1198.73,-986.62 1299.54,-174.98 108.91,876.84 -1206.42,1016.39 -1299.54,174.98zm10511.31 -11333.93c-40.15,-394.12 -39.58,-573.43 2,-967.26 -1271.58,128.75 -2993.44,817.17 -3935.39,1357.34 -532.72,305.49 -1840.97,1137.85 -2297.89,1634.42 -109.57,119.08 -232.76,202.97 -354.39,316.16 -419.13,390.03 -1188.5,1302.5 -1508.65,1783.62 -354.7,533.03 -666.55,1021.63 -974.86,1647.54 -529.85,1075.6 -921.62,2287.17 -1103.06,3497.48 -14.54,97.07 -28.28,188.29 -39.87,287.51l-36.04 225.79c-1.67,5.02 -8.35,25.4 -9.67,21.19 -1.34,-4.25 -6.25,14.5 -10.48,21.13 -170.83,85.63 -281.65,105.91 -442.82,218.86 -99.92,70 -270.64,239.56 -336.28,335.27 -180.34,262.94 -310.81,641.22 -264.28,1037.25 80.81,687.65 612.86,1257.98 1335.3,1301.13 1639.83,97.92 2182.59,-2117.6 714.65,-2824.97 0.77,-511.48 251.24,-1517.31 400.02,-1992.54 1190.23,-3801.99 4098.96,-6550.33 7898.97,-7656.95 165.45,-48.19 887.37,-196.29 962.74,-242.97z"/>
+   <path d="M11636.91 16734.32c70.28,1072.07 884.59,1952.93 2010.64,1918.3 1042.49,-32.04 1903.08,-934.41 1879.52,-2034.97 -23.04,-1075.81 -922.87,-1969.34 -2026.86,-1917.64 -1010.75,47.33 -1934.97,941.15 -1863.3,2034.31z"/>
+   <path d="M21071.71 15507.38c-367.36,-71.9 -684.82,-409.75 -822.9,-682.85 -384.13,-759.68 -41.34,-1663.52 388.06,-2318.74 160.26,-244.55 464.4,-651.6 702.25,-818.45 210.17,179.57 540.75,590.41 689.86,831.96 495.64,802.91 938.09,2038.91 76.34,2737.97 -98.74,80.1 -355.11,261.24 -516.57,244.22 -0.72,-434.53 -60.52,-326.47 306.14,-687.96 182.01,-179.46 482.12,-426.41 417.87,-614.05 -232.66,-378.27 -542.03,143.65 -739.37,269.29 3.03,-185.7 16.47,-779.74 -13.2,-929 -49.06,-246.78 -449.25,-285.06 -467.87,104.09 -29.02,606.5 3.46,1247.82 -20.61,1863.52zm533.84 783.24c329.27,-125.67 519.81,-150.53 800.89,-353.06 1425.65,-1027.21 924.4,-2807.03 66.43,-4036.97 -173.54,-248.77 -908.6,-1143.8 -1158.17,-1129.72 -103.14,5.83 -276.8,178.18 -343.4,234.91l-292.67 289.33c-511.98,541.6 -1078.95,1463.97 -1239.37,2201.02 -216.01,992.34 47.34,1694.71 689.21,2322.05 321.09,313.81 813.35,407.18 936.07,479.09 43.38,558.13 -33.13,1283.79 -55.27,1836.43l650.78 305.4 -54.5 -2148.48z"/>
+   <path d="M16729.76 20235.22c57.22,114.22 112.96,218.31 156.5,339.24 92.63,257.28 163.26,508.92 191.77,795.96 61.16,616 4.9,1337.42 20.02,1969.15 483.08,7.97 3140.02,-1390.96 3244.7,-1622.99 34.6,-542.15 -58.54,-969.06 -298.14,-1356.28 -712.48,-1151.39 -2498.32,-1285.48 -3489.41,-450.15l174.56 325.07z"/>
+   <path d="M10057.54 23337.88c126.52,-1035.54 -246.2,-1886.35 379.88,-3112.61 55.49,-108.68 143.89,-210.2 175.31,-315.12 -500.75,-555.75 -1752.17,-676.9 -2570.98,-332.03 -721.06,303.69 -1264.9,998.69 -1232,2051.06 108.04,122.09 562.2,397.84 734.67,509.45 250.43,162.06 509.17,307.55 790.37,461.97 378.94,208.11 1315.36,659.7 1722.75,737.28z"/>
+   <path d="M16593.44 17928.9c128.22,753.73 831.95,1407.07 1743.64,1257.05 740.15,-121.82 1401.23,-870.57 1246.86,-1775.28 -129.93,-761.46 -828.25,-1416.6 -1751.28,-1270.27 -747.76,118.53 -1394.32,876.7 -1239.22,1788.5z"/>
+   <path d="M7565.37 17841.49c72.85,779.34 801.25,1444.61 1673.23,1354.12 764.91,-79.36 1452.07,-812 1341.3,-1697.2 -98.72,-788.88 -772.54,-1474.29 -1676.61,-1371.01 -788.58,90.08 -1422.02,814.39 -1337.92,1714.09z"/></g></svg>
+      </div>
+      <div><div class="sb-name">DigiNduk</div><div class="sb-tagline">Kependudukan Desa</div></div>
+    </div>
+    <div class="sb-user">
+      <div class="sb-avatar" id="sb-ava">A</div>
+      <div><div class="sb-uname" id="sb-name">Administrator</div><div class="sb-urole" id="sb-role">Kepala Desa</div></div>
+    </div>
+
+    <div class="sb-sec">
+      <div class="sb-sec-label">Utama</div>
+      <a class="sb-item active" data-page="dashboard" href="#dashboard" title="Dashboard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        <span>Dashboard</span>
+      </a>
+    </div>
+    <div class="sb-sec">
+      <div class="sb-sec-label">Data Penduduk</div>
+      <a class="sb-item" data-page="kk" href="#kk" title="Kartu Keluarga">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+        <span>Kartu Keluarga</span>
+      </a>
+      <a class="sb-item" data-page="penduduk" href="#penduduk" title="Data Penduduk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        <span>Data Penduduk</span>
+      </a>
+      <a class="sb-item" data-page="sementara" href="#sementara" title="Penduduk Sementara">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 19v-1a4 4 0 00-4-4H6a4 4 0 00-4 4v1"/><circle cx="8" cy="7" r="4"/><circle cx="18" cy="18" r="4"/><path d="M18 16v2l1.2 1.2"/></svg>
+        <span>Penduduk Sementara</span>
+      </a>
+    </div>
+    <div class="sb-sec">
+      <div class="sb-sec-label">Peristiwa</div>
+      <a class="sb-item" data-page="kelahiran" href="#kelahiran" title="Kelahiran">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6"/><path d="M9 16h6"/><path d="M8 7a4 4 0 018 0"/><circle cx="12" cy="11" r="7"/><path d="M9 19v2"/><path d="M15 19v2"/><path d="M9 4.5C9.5 3 11 2 12.5 2"/></svg>
+        <span>Kelahiran</span>
+      </a>
+      <a class="sb-item" data-page="kematian" href="#kematian" title="Kematian">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21h16"/><path d="M7 21V8a5 5 0 0110 0v13"/><path d="M9 12h6"/><path d="M9 16h6"/></svg>
+        <span>Kematian</span>
+      </a>
+      <a class="sb-item" data-page="mobilitas" href="#mobilitas" title="Mobilitas Penduduk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16"/><path d="M16 3l4 4-4 4"/><path d="M20 17H4"/><path d="M8 13l-4 4 4 4"/></svg>
+        <span>Mobilitas Penduduk</span>
+      </a>
+    </div>
+    <div class="sb-sec">
+      <div class="sb-sec-label">Laporan</div>
+      <a class="sb-item" data-page="laporan" href="#laporan" title="Laporan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10,9 9,9 8,9"/></svg>
+        <span>Laporan</span>
+      </a>
+    </div>
+    <div class="sb-sec">
+      <div class="sb-sec-label">Sistem</div>
+      <a class="sb-item" data-page="users" href="#users" title="Manajemen Pengguna">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <span>Manajemen Pengguna</span>
+      </a>
+      <a class="sb-item" data-page="backup" href="#backup" title="Backup & Restore">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 102.13-9.36L1 10"/></svg>
+        <span>Backup & Restore</span>
+      </a>
+    </div>
+
+    <div class="sb-foot">
+      <div class="fb-pill">
+        <div class="fb-dot spin" id="fb-dot"></div>
+        <span id="fb-txt">Menghubungkan...</span>
+      </div>
+    </div>
+  </aside>
+
+  <div id="main">
+    <div id="topbar">
+      <button class="tb-menu" onclick="toggleSB()" title="Ciutkan / Perluas Sidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <div class="tb-title" id="tb-title">Dashboard</div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <div class="tb-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="g-search" placeholder="Cari NIK, nama..." oninput="gSearch(this.value)"/>
+        </div>
+        <button class="tb-logout" onclick="doLogout()" title="Keluar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><polyline points="16,17 21,12 16,7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        </button>
+        <button class="tb-dark tb-perf" type="button" onclick="togglePerf()" id="perf-btn" aria-pressed="false" aria-label="Mode Hemat Performa" title="Mode Hemat Performa: nonaktif">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+        </button>
+        <button class="tb-dark tb-theme" onclick="toggleDark()" id="dark-btn" type="button" aria-label="Aktifkan mode gelap" title="Tema">
+          <svg class="tb-theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8a8.5 8.5 0 1 0 11.3 11.3Z"/>
+          </svg>
+          <svg class="tb-theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3.5"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="content">
+
+      <!-- DASHBOARD -->
+      <div class="page active" id="page-dashboard">
+
+        <!-- HEADER ROW -->
+        <div class="dash-header">
+          <div>
+            <div class="sec-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:20px;height:20px;flex-shrink:0"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span id="dash-greet">Dashboard</span></div>
+            <div class="sec-sub" id="dash-date"></div>
+          </div>
+        </div>
+
+
+        <!-- BENTO GRID — urutan: Total Penduduk, Jenis Kelamin, lalu kartu lain; semua id & fungsi render lama dipertahankan -->
+        <div class="bento" id="dash-bento">
+          <div class="bento-slot" id="pop-hero-slot"></div>
+          <div class="card dash-chart-card b-card" id="card-gender" onclick="toggleChartMode('c-gender', this)" style="cursor:pointer;position:relative;--d:2;--t:4;--m:2;--rd:2;--i:1" title="Klik untuk toggle">
+    <div class="chart-mode-tooltip" style="position:absolute;top:10px;right:10px;background:var(--blue);color:#fff;padding:3px 10px;border-radius:20px;font-size:10px;font-weight:800;opacity:0;transition:opacity .3s;pointer-events:none;z-index:10;white-space:nowrap">Tampil Jumlah</div>
+    <div class="card-h"><div class="card-title">
+      <span class="card-icon-badge" style="background:linear-gradient(135deg,#0047AB,#4a90d9)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="width:14px;height:14px"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></span>
+      Jenis Kelamin
+    </div></div>
+    <div class="card-body">
+      <div class="gd-grid" id="c-gender" role="group" aria-label="Komposisi jenis kelamin">
+        <div class="gd-col m" id="gd-m">
+          <div class="gd-figwrap"><svg class="gd-fig" viewBox="0 0 80 160" aria-hidden="true">
+            <defs><clipPath id="gdClipM"><circle cx="40" cy="17" r="14"/><rect x="11" y="38" width="58" height="62" rx="17"/><rect x="24" y="92" width="15" height="62" rx="7.5"/><rect x="41" y="92" width="15" height="62" rx="7.5"/></clipPath></defs>
+            <g clip-path="url(#gdClipM)"><rect class="gd-track" width="80" height="160"/>
+              <g class="gd-liquid"><g class="gd-wave w2"><path d="M0 8 Q10 2 20 8 T40 8 T60 8 T80 8 T100 8 T120 8 V180 H0Z"/></g><g class="gd-wave w1"><path d="M0 8 Q10 2 20 8 T40 8 T60 8 T80 8 T100 8 T120 8 V180 H0Z"/></g></g></g>
+          </svg></div>
+          <div class="gd-info"><div class="gd-num" id="gd-m-num">0</div><div class="gd-lbl">Laki-laki</div><div class="pop-chip sm eq" id="gd-m-chip"></div></div>
+        </div>
+        <div class="gd-col f" id="gd-f">
+          <div class="gd-figwrap"><svg class="gd-fig" viewBox="0 0 80 160" aria-hidden="true">
+            <defs><clipPath id="gdClipF"><circle cx="40" cy="17" r="14"/><path d="M28 40 H52 Q58 40 60 47 L74 100 Q76 108 68 108 H12 Q4 108 6 100 L20 47 Q22 40 28 40Z"/><rect x="27" y="102" width="11" height="52" rx="5.5"/><rect x="42" y="102" width="11" height="52" rx="5.5"/></clipPath></defs>
+            <g clip-path="url(#gdClipF)"><rect class="gd-track" width="80" height="160"/>
+              <g class="gd-liquid"><g class="gd-wave w2"><path d="M0 8 Q10 2 20 8 T40 8 T60 8 T80 8 T100 8 T120 8 V180 H0Z"/></g><g class="gd-wave w1"><path d="M0 8 Q10 2 20 8 T40 8 T60 8 T80 8 T100 8 T120 8 V180 H0Z"/></g></g></g>
+          </svg></div>
+          <div class="gd-info"><div class="gd-num" id="gd-f-num">0</div><div class="gd-lbl">Perempuan</div><div class="pop-chip sm eq" id="gd-f-chip"></div></div>
+        </div>
+      </div>
+      <div class="gd-cap">per Bulan ini</div>
+    </div>
+  </div>
+          <div class="bento-stats" id="stat-cards"></div>
+          <div class="b-card b-stat b-mob" id="card-mob" style="--d:2;--t:2;--m:1;--rd:1;--i:3">
+    <div class="mb-wrap">
+      <div class="mb-info">
+        <div class="b-stat-top"><div class="stat-icon" style="background:linear-gradient(135deg,#ff2d55,#ff6b6b);color:#fff" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M16 3l4 4-4 4"/><path d="M20 17H4"/><path d="M8 13l-4 4 4 4"/></svg></div></div>
+        <div class="b-stat-body">
+          <div class="stat-val" data-target="0">0</div>
+          <div class="stat-lbl">Mobilitas Penduduk</div>
+        </div>
+      </div>
+      <div class="mb-grid is-pre" id="c-mob" role="group" aria-label="Pindah keluar dan pindah masuk">
+        <div class="mb-tile out" style="--i:0">
+          <span class="mb-ico"><svg class="mb-arrow" viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><defs><linearGradient id="mbOutArrowGradient" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient></defs><g stroke="url(#mbOutArrowGradient)"><path d="M12 19V6"/><path d="M6.5 11.5L12 6l5.5 5.5"/></g></svg></span>
+          <div class="mb-num" id="mb-out-num">0</div><div class="mb-lbl">Keluar</div>
+        </div>
+        <div class="mb-tile in" style="--i:1">
+          <span class="mb-ico"><svg class="mb-arrow" viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><defs><linearGradient id="mbInArrowGradient" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient></defs><g stroke="url(#mbInArrowGradient)"><path d="M12 5v13"/><path d="M6.5 12.5L12 18l5.5-5.5"/></g></svg></span>
+          <div class="mb-num" id="mb-in-num">0</div><div class="mb-lbl">Masuk</div>
+        </div>
+      </div>
+    </div>
+  </div>
+          <div class="bento-stats" id="stat-cards-b"></div>
+          <div class="card dash-chart-card b-card" id="card-kawin" onclick="toggleChartMode('c-kawin', this)" style="cursor:pointer;position:relative;--d:2;--t:2;--m:2;--rd:1;--i:8" title="Klik untuk toggle">
+    <div class="chart-mode-tooltip" style="position:absolute;top:10px;right:10px;background:var(--blue);color:#fff;padding:3px 10px;border-radius:20px;font-size:10px;font-weight:800;opacity:0;transition:opacity .3s;pointer-events:none;z-index:10;white-space:nowrap">Tampil Jumlah</div>
+    <div class="card-h"><div class="card-title">
+      <span class="card-icon-badge" style="background:linear-gradient(135deg,#ff3b30,#ff6b6b)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="width:14px;height:14px"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></span>
+      Status Perkawinan
+    </div></div>
+    <div class="card-body">
+      <div class="ks-grid is-pre" id="c-kawin" role="group" aria-label="Komposisi status perkawinan">
+        <div class="ks-tile t0" style="--i:0">
+          <span class="ks-ico ic-single"><svg class="ks-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7.5" r="3.6"/><path d="M5 20.5v-1.2a5.2 5.2 0 015.2-5.2h3.6a5.2 5.2 0 015.2 5.2v1.2"/></svg></span><span class="ks-lbl">Belum Kawin</span>
+          <div class="ks-num" id="ks-0-num">0</div>
+          <svg class="ks-wm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7.5" r="3.6"/><path d="M5 20.5v-1.2a5.2 5.2 0 015.2-5.2h3.6a5.2 5.2 0 015.2 5.2v1.2"/></svg>
+        </div>
+        <div class="ks-tile t1" style="--i:1">
+          <span class="ks-ico ic-rings"><svg class="ks-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="ring r1"><circle cx="8.8" cy="14.5" r="5.2"/></g><g class="ring r2"><circle cx="15.2" cy="14.5" r="5.2"/></g><path d="M10.3 5.4L12 3.2l1.7 2.2-1.7 2.1z"/></svg></span><span class="ks-lbl">Kawin</span>
+          <div class="ks-num" id="ks-1-num">0</div>
+          <svg class="ks-wm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g><circle cx="8.8" cy="14.5" r="5.2"/></g><g><circle cx="15.2" cy="14.5" r="5.2"/></g><path d="M10.3 5.4L12 3.2l1.7 2.2-1.7 2.1z"/></svg>
+        </div>
+        <div class="ks-tile t2" style="--i:2">
+          <span class="ks-ico ic-heart"><svg class="ks-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/><path class="crack" pathLength="1" d="M12 5.7l-1.8 3.6 3.2 2.4-2.2 4.2"/></svg></span><span class="ks-lbl">Cerai Hidup</span>
+          <div class="ks-num" id="ks-2-num">0</div>
+          <svg class="ks-wm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/><path d="M12 5.7l-1.8 3.6 3.2 2.4-2.2 4.2"/></svg>
+        </div>
+        <div class="ks-tile t3" style="--i:3">
+          <span class="ks-ico ic-candle"><svg class="ks-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="11.5" width="7" height="9.5" rx="1.6"/><path d="M12 8.2v3.3"/><path class="flame" d="M12 2.6c2 2 2.6 3.7 0 5.4-2.6-1.7-2-3.4 0-5.4z"/></svg></span><span class="ks-lbl">Cerai Mati</span>
+          <div class="ks-num" id="ks-3-num">0</div>
+          <svg class="ks-wm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="11.5" width="7" height="9.5" rx="1.6"/><path d="M12 8.2v3.3"/><path d="M12 2.6c2 2 2.6 3.7 0 5.4-2.6-1.7-2-3.4 0-5.4z"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+          <div class="card dash-chart-card b-card b-center agama-card" onclick="toggleChartMode('c-agama', this)" style="cursor:pointer;position:relative;--d:2;--t:2;--m:2;--rd:1;--i:12" title="Klik untuk toggle">
+              <div class="chart-mode-tooltip" style="position:absolute;top:10px;right:10px;background:var(--blue);color:#fff;padding:3px 10px;border-radius:20px;font-size:10px;font-weight:800;opacity:0;transition:opacity .3s;pointer-events:none;z-index:10;white-space:nowrap">Tampil Jumlah</div>
+              <div class="card-h"><div class="card-title">
+                <span class="card-icon-badge" style="background:linear-gradient(135deg,#34c759,#30d158)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="width:14px;height:14px"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+                Agama
+              </div></div>
+              <div class="card-body">
+                <div class="donut-wrap agama-donut-wrap">
+                  <div class="donut-canvas-wrap agama-donut">
+                    <canvas id="c-agama" width="130" height="130" aria-label="Donut chart distribusi agama"></canvas>
+                    <div class="agama-donut-center"><div class="agama-donut-value" id="c-agama-total">0</div><div class="agama-donut-label">Jiwa</div></div>
+                  </div>
+                  <div class="donut-legend agama-breakdown" id="c-agama-breakdown" aria-label="Rincian agama"></div>
+                </div>
+              </div>
+            </div>
+          <div class="card dash-chart-card b-card b-center" onclick="toggleChartMode('c-kk', this)" style="cursor:pointer;position:relative;--d:2;--t:4;--m:2;--rd:1;--i:10" title="Klik untuk toggle">
+              <div class="chart-mode-tooltip" style="position:absolute;top:10px;right:10px;background:var(--blue);color:#fff;padding:3px 10px;border-radius:20px;font-size:10px;font-weight:800;opacity:0;transition:opacity .3s;pointer-events:none;z-index:10;white-space:nowrap">Tampil Jumlah</div>
+              <div class="card-h"><div class="card-title">
+                <span class="card-icon-badge" style="background:linear-gradient(135deg,#5856d6,#af52de)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="width:14px;height:14px"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg></span>
+                Kepala Keluarga
+              </div></div>
+              <div class="card-body"><div class="donut-wrap"><div class="donut-canvas-wrap"><canvas id="c-kk" width="130" height="130"></canvas><div class="donut-center"><div class="donut-center-val" id="c-kk-total">0</div><div class="donut-center-lbl">KK</div></div></div><div class="donut-legend" id="c-kk-leg"></div></div></div>
+            </div>
+          <div class="card dash-chart-card b-card" onclick="toggleBarMode('c-pekerjaan', this)" style="cursor:pointer;position:relative;--d:2;--t:4;--m:2;--rd:1;--i:14" title="Klik untuk toggle">
+              <div class="chart-mode-tooltip" style="position:absolute;top:10px;right:10px;background:var(--blue);color:#fff;padding:3px 10px;border-radius:20px;font-size:10px;font-weight:800;opacity:0;transition:opacity .3s;pointer-events:none;z-index:10;white-space:nowrap">Tampil Jumlah</div>
+              <div class="card-h"><div class="card-title">
+                <span class="card-icon-badge" style="background:linear-gradient(135deg,#af52de,#e040fb)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="width:14px;height:14px"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></span>
+                Pekerjaan
+              </div></div>
+              <div class="card-body"><div class="lollipop-chart lollipop-chart-scroll" id="c-pekerjaan"></div></div>
+            </div>
+          <div class="card dash-chart-card b-card b-center" onclick="toggleChartMode('c-goldar', this)" style="cursor:pointer;position:relative;--d:2;--t:2;--m:2;--rd:1;--i:9" title="Klik untuk toggle">
+              <div class="chart-mode-tooltip" style="position:absolute;top:10px;right:10px;background:var(--blue);color:#fff;padding:3px 10px;border-radius:20px;font-size:10px;font-weight:800;opacity:0;transition:opacity .3s;pointer-events:none;z-index:10;white-space:nowrap">Tampil Jumlah</div>
+              <div class="card-h"><div class="card-title">
+                <span class="card-icon-badge" style="background:linear-gradient(135deg,#ff2d55,#ff453a)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="width:14px;height:14px"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><circle cx="9" cy="9" r="1" fill="#fff"/><circle cx="15" cy="9" r="1" fill="#fff"/></svg></span>
+                Golongan Darah
+              </div></div>
+              <div class="card-body"><div class="donut-wrap"><div class="donut-canvas-wrap"><canvas id="c-goldar" width="130" height="130"></canvas><div class="donut-center"><div class="donut-center-val" id="c-goldar-total">0</div><div class="donut-center-lbl">Jiwa</div></div></div><div class="donut-legend" id="c-goldar-leg"></div></div></div>
+            </div>
+          <div class="card dash-chart-card b-card" onclick="toggleBarMode('c-usia', this)" style="cursor:pointer;position:relative;--d:2;--t:2;--m:2;--rd:1;--i:11" title="Klik untuk toggle">
+              <div class="chart-mode-tooltip" style="position:absolute;top:10px;right:10px;background:var(--blue);color:#fff;padding:3px 10px;border-radius:20px;font-size:10px;font-weight:800;opacity:0;transition:opacity .3s;pointer-events:none;z-index:10;white-space:nowrap">Tampil Jumlah</div>
+              <div class="card-h"><div class="card-title">
+                <span class="card-icon-badge" style="background:linear-gradient(135deg,#007aff,#5ac8fa)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="width:14px;height:14px"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></span>
+                Kelompok Usia
+              </div></div>
+              <div class="card-body"><div class="age-histogram" id="c-usia" aria-label="Diagram kelompok usia"></div></div>
+            </div>
+          <div class="card dash-chart-card b-card education-card" onclick="toggleBarMode('c-pendidikan', this)" style="cursor:pointer;position:relative;--d:3;--t:4;--m:2;--rd:1;--i:13" title="Klik untuk toggle">
+              <div class="chart-mode-tooltip" style="position:absolute;top:10px;right:10px;background:var(--blue);color:#fff;padding:3px 10px;border-radius:20px;font-size:10px;font-weight:800;opacity:0;transition:opacity .3s;pointer-events:none;z-index:10;white-space:nowrap">Tampil Jumlah</div>
+              <div class="card-h"><div class="card-title">
+                <span class="card-icon-badge" style="background:linear-gradient(135deg,#ff9500,#ffcc00)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="width:14px;height:14px"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+                Pendidikan
+              </div></div>
+              <div class="card-body"><div class="education-histogram" id="c-pendidikan" aria-label="Diagram pendidikan"></div></div>
+            </div>
+          <div class="card dash-chart-card b-card" style="--d:3;--t:4;--m:2;--rd:1;--i:15">
+              <div class="card-h"><div class="card-title">
+                <span class="card-icon-badge" style="background:linear-gradient(135deg,#5ac8fa,#007aff)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="width:14px;height:14px"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg></span>
+                Aktivitas Terbaru
+              </div></div>
+              <div id="c-activity"></div>
+            </div>
+          <div class="card dash-chart-card b-card" id="c-vital-card" style="position:relative;--d:4;--t:4;--m:2;--rd:1;--i:16">
+            <div class="chart-mode-tooltip" style="position:absolute;top:10px;right:10px;background:var(--blue);color:#fff;padding:3px 10px;border-radius:20px;font-size:10px;font-weight:800;opacity:0;transition:opacity .3s;pointer-events:none;z-index:10;white-space:nowrap">Tampil Per Tahun</div>
+            <div class="card-h">
+              <div class="card-title">
+                <span class="card-icon-badge" style="background:linear-gradient(135deg,#00c7be,#34c759)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="width:14px;height:14px"><polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/></svg></span>
+                <span id="c-vital-title">Tren Kelahiran &amp; Kematian per Tahun</span>
+              </div>
+              <div class="b-tools"><div id="c-vital-legend" style="display:flex;gap:14px;font-size:11px;font-weight:800"></div><div class="b-seg" role="group" aria-label="Periode tren"><button type="button" data-p="tahunan" aria-pressed="true" class="on" onclick="setVitalPeriod('tahunan')">Tahun</button><button type="button" data-p="bulanan" aria-pressed="false" onclick="setVitalPeriod('bulanan')">Bulan</button></div></div>
+            </div>
+            <div class="card-body" style="padding-bottom:10px">
+              <div id="c-vital-chart" style="position:relative;width:100%">
+                <div id="c-vital-bars"></div>
+                <canvas id="c-vital-line" height="220" style="width:100%;max-height:240px;display:none"></canvas>
+              </div>
+              <div id="c-vital-empty" class="empty" style="display:none;padding:20px">
+                <div class="empty-icon">📊</div>
+                <div class="empty-sub">Belum ada data kelahiran atau kematian tercatat</div>
+              </div>
+            </div>
+          </div>
+          <div class="card dash-chart-card b-card" style="--d:2;--t:4;--m:2;--rd:1;--i:17">
+              <div class="card-h"><div class="card-title">
+                <span class="card-icon-badge" style="background:linear-gradient(135deg,#ff2d55,#ff6b6b)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="width:14px;height:14px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                Ringkasan Desa
+              </div></div>
+              <div class="card-body b-sum" id="c-ringkasan"></div>
+            </div>
+        </div>
+
+        <!-- FAB SPEED-DIAL — akses cepat tambah/catat dari Dashboard -->
+        <div class="dfab-backdrop" id="dfab-backdrop" onclick="closeDashFab()"></div>
+        <div class="dfab-wrap" id="dfab-wrap">
+          <div class="dfab-item" style="--i:0" onclick="dashFabGo('kk')">
+            <span class="dfab-label">Kartu Keluarga</span>
+            <span class="dfab-btn" style="--c1:#5856d6;--c2:#af52de">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+            </span>
+          </div>
+          <div class="dfab-item" style="--i:1" onclick="dashFabGo('pddk')">
+            <span class="dfab-label">Data Penduduk</span>
+            <span class="dfab-btn" style="--c1:#007aff;--c2:#5ac8fa">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </span>
+          </div>
+          <div class="dfab-item" style="--i:2" onclick="dashFabGo('sem')">
+            <span class="dfab-label">Penduduk Sementara</span>
+            <span class="dfab-btn" style="--c1:#ff9500;--c2:#ffcc00">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 19v-1a4 4 0 00-4-4H6a4 4 0 00-4 4v1"/><circle cx="8" cy="7" r="4"/><circle cx="18" cy="18" r="4"/><path d="M18 16v2l1.2 1.2"/></svg>
+            </span>
+          </div>
+          <div class="dfab-item" style="--i:3" onclick="dashFabGo('lahir')">
+            <span class="dfab-label">Kelahiran</span>
+            <span class="dfab-btn" style="--c1:#34c759;--c2:#30d158">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6"/><path d="M9 16h6"/><path d="M8 7a4 4 0 018 0"/><circle cx="12" cy="11" r="7"/><path d="M9 19v2"/><path d="M15 19v2"/><path d="M9 4.5C9.5 3 11 2 12.5 2"/></svg>
+            </span>
+          </div>
+          <div class="dfab-item" style="--i:4" onclick="dashFabGo('mati')">
+            <span class="dfab-label">Kematian</span>
+            <span class="dfab-btn" style="--c1:#636366;--c2:#48484a">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21h16"/><path d="M7 21V8a5 5 0 0110 0v13"/><path d="M9 12h6"/><path d="M9 16h6"/></svg>
+            </span>
+          </div>
+          <button type="button" class="dfab-main" id="dfab-main" onclick="toggleDashFab()" aria-label="Tambah / Catat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- KK -->
+      <div class="page" id="page-kk">
+        <div class="sec-head">
+          <div><div class="sec-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>Kartu Keluarga</div><div class="sec-sub">Data Kartu Keluarga terdaftar</div></div>
+          <button class="btn btn-primary" onclick="openMd('md-kk');resetF('kk')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            Tambah KK
+          </button>
+        </div>
+        <div class="card">
+          <div class="card-h">
+            <div class="filters">
+              <input class="fc" style="width:200px" placeholder="Cari No.KK / Kepala KK..." oninput="KKP=1;renderKK()" id="kk-q"/>
+              <select class="fsel" onchange="KKP=1;renderKK()" id="kk-dsn"><option value="">Semua Dusun</option></select>
+              <select class="fsel" onchange="KKP=1;renderKK()" id="kk-rt-f"><option value="">Semua RT</option></select>
+              <select class="fsel" onchange="KKP=1;renderKK()" id="kk-rw-f"><option value="">Semua RW</option></select>
+              <select class="fsel" onchange="KKP=1;renderKK()" id="kk-jiwa-f">
+                <option value="">Semua Jumlah Jiwa</option>
+                <option value="1">1 Jiwa</option>
+                <option value="2">2 Jiwa</option>
+                <option value="3">3 Jiwa</option>
+                <option value="4">4 Jiwa</option>
+                <option value="5">5 Jiwa</option>
+                <option value="6+">6+ Jiwa</option>
+              </select>
+            </div>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>No. KK</th><th>Kepala Keluarga</th><th>Dusun / RT RW</th><th>Anggota</th><th>Status</th><th>Aksi</th></tr></thead>
+              <tbody id="kk-tb"></tbody>
+            </table>
+          </div>
+          <div class="pag" id="kk-pag"></div>
+        </div>
+      </div>
+
+      <!-- PENDUDUK -->
+      <div class="page" id="page-penduduk">
+        <div class="sec-head">
+          <div><div class="sec-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>Data Penduduk</div><div class="sec-sub" id="pddk-result-sub">Seluruh penduduk terdaftar</div></div>
+        </div>
+
+        <!-- FAB: Tambah Penduduk — selalu standby saat scroll, posisi bottom-right
+             sesuai zona jangkauan ibu jari & konvensi Material Design -->
+        <button class="fab" onclick="openMd('md-pddk');resetF('pddk')" aria-label="Tambah Penduduk">
+          <span class="fab-label">Tambah Penduduk</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+
+        <!-- MULTI-FILTER PANEL -->
+        <div class="card card-has-dropdown" id="pddk-filter-panel" style="margin-bottom:14px">
+          <div class="card-h" style="cursor:pointer;user-select:none" onclick="toggleFilterPanel()">
+            <div class="card-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+              Filter &amp; Pencarian
+              <span id="pddk-active-count" style="display:none;background:var(--blue);color:#fff;font-size:10px;font-weight:900;padding:2px 7px;border-radius:99px;margin-left:4px">0</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px">
+              <button type="button" id="pddk-reset-btn" class="btn btn-sm btn-danger" onclick="event.stopPropagation();resetPddkFilters()" style="display:none">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:11px;height:11px"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                Reset Filter
+              </button>
+              <svg id="pddk-filter-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:16px;height:16px;color:var(--text3);transition:transform .2s ease;flex-shrink:0"><polyline points="6,9 12,15 18,9"/></svg>
+            </div>
+          </div>
+          <div id="pddk-filter-body" style="padding:14px 16px">
+            <!-- Row 1: NIK/Nama full width (permanen) -->
+            <div style="margin-bottom:10px">
+              <div class="fl">NIK / Nama</div>
+              <div style="position:relative">
+                <input class="fc" id="pddk-q" placeholder="Cari NIK atau nama..."
+                  oninput="debouncePddkFilter()"
+                  style="padding-right:32px;text-transform:none"/>
+                <button type="button" id="pddk-q-clear"
+                  onclick="clearPddkField('pddk-q')"
+                  style="display:none;position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:var(--text3);padding:4px;line-height:1">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+              </div>
+            </div>
+            <!-- Row 2: filter ringkas (otomatis bersanding/wrap) -->
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-bottom:10px" class="pddk-filter-row">
+              <div>
+                <div class="fl">Jenis Kelamin</div>
+                <select class="fc" id="pddk-f-jk" onchange="runPddkFilter()">
+                  <option value="">Semua</option>
+                  <option value="L">Laki-laki</option>
+                  <option value="P">Perempuan</option>
+                </select>
+              </div>
+              <div>
+                <div class="fl">Status Penduduk</div>
+                <select class="fc" id="pddk-f-sts" onchange="runPddkFilter()">
+                  <option value="aktif">Aktif</option>
+                  <option value="meninggal">Meninggal</option>
+                  <option value="pindah">Pindah</option>
+                  <option value="semua">Semua (termasuk arsip)</option>
+                </select>
+              </div>
+              <div>
+                <div class="fl">Disabilitas</div>
+                <select class="fc" id="pddk-f-disabilitas" onchange="runPddkFilter()">
+                  <option value="semua">Semua</option>
+                  <option value="ada">Ada</option>
+                  <option value="tidak">Tidak Ada</option>
+                </select>
+              </div>
+              <div>
+                <div class="fl">RT</div>
+                <input class="fc" id="pddk-f-rt" maxlength="3" inputmode="numeric" placeholder="001" oninput="debouncePddkFilter()"/>
+              </div>
+              <div>
+                <div class="fl">RW</div>
+                <input class="fc" id="pddk-f-rw" maxlength="3" inputmode="numeric" placeholder="001" oninput="debouncePddkFilter()"/>
+              </div>
+              <div>
+                <div class="fl">Status Perkawinan</div>
+                <select class="fc" id="pddk-f-kawin" onchange="runPddkFilter()">
+                  <option value="">Semua</option>
+                  <option value="Belum Kawin">Belum Kawin</option>
+                  <option value="Kawin">Kawin</option>
+                  <option value="Cerai Hidup">Cerai Hidup</option>
+                  <option value="Cerai Mati">Cerai Mati</option>
+                </select>
+              </div>
+              <div>
+                <div class="fl">SDHK</div>
+                <select class="fc" id="pddk-f-sdhk" onchange="runPddkFilter()">
+                  <option value="">Semua</option>
+                  <option value="Kepala Keluarga">Kepala Keluarga</option>
+                  <option value="Istri">Istri</option>
+                  <option value="Anak">Anak</option>
+                  <option value="Menantu">Menantu</option>
+                  <option value="Cucu">Cucu</option>
+                  <option value="Orang Tua">Orang Tua</option>
+                  <option value="Mertua">Mertua</option>
+                  <option value="Famili Lain">Famili Lain</option>
+                  <option value="Pembantu Rumah Tangga">Pembantu Rumah Tangga</option>
+                  <option value="Penghuni Lain">Penghuni Lain</option>
+                </select>
+              </div>
+              <div>
+                <div class="fl">Agama</div>
+                <select class="fc" id="pddk-f-agama" onchange="runPddkFilter()">
+                  <option value="">Semua</option>
+                  <option value="Islam">Islam</option>
+                  <option value="Kristen">Kristen</option>
+                  <option value="Katolik">Katolik</option>
+                  <option value="Hindu">Hindu</option>
+                  <option value="Buddha">Buddha</option>
+                  <option value="Konghucu">Konghucu</option>
+                </select>
+              </div>
+              <div>
+                <div class="fl">Pendidikan Terakhir</div>
+                <select class="fc" id="pddk-f-pendidikan" onchange="runPddkFilter()">
+                  <option value="">Semua</option>
+                  <option value="Tidak/Belum Sekolah">Tidak/Belum Sekolah</option>
+                  <option value="Belum Tamat SD/Sederajat">Belum Tamat SD/Sederajat</option>
+                  <option value="Tamat SD/Sederajat">Tamat SD/Sederajat</option>
+                  <option value="SLTP/Sederajat">SLTP/Sederajat</option>
+                  <option value="SLTA/Sederajat">SLTA/Sederajat</option>
+                  <option value="Diploma I/II">Diploma I/II</option>
+                  <option value="Akademi/Diploma III/S. Muda">Akademi/Diploma III/S. Muda</option>
+                  <option value="Diploma IV/Strata I">Diploma IV/Strata I</option>
+                  <option value="Strata II">Strata II</option>
+                  <option value="Strata III">Strata III</option>
+                  <option value="S2">S2</option>
+                  <option value="S3">S3</option>
+                </select>
+              </div>
+              <div>
+                <div class="fl">Golongan Darah</div>
+                <select class="fc" id="pddk-f-goldar" onchange="runPddkFilter()">
+                  <option value="">Semua</option>
+                  <option value="A">A</option>
+                  <option value="B">B</option>
+                  <option value="AB">AB</option>
+                  <option value="O">O</option>
+                  <option value="-">Tidak Tahu</option>
+                </select>
+              </div>
+            </div>
+            <!-- Row 4: Pekerjaan (full width) -->
+            <div style="margin-bottom:10px">
+              <div class="fl">Pekerjaan</div>
+              <div style="position:relative">
+                <input class="fc" id="pddk-f-pekerjaan" placeholder="Ketik untuk mencari pekerjaan..."
+                  oninput="onPddkPekerjaanInput();showPddkPekFilter()"
+                  onfocus="showPddkPekFilter()"
+                  onblur="setTimeout(()=>{const x=document.getElementById('pddk-f-pek-dd');if(x)x.style.display='none'},180)"
+                  autocomplete="off"
+                  style="text-transform:none"/>
+                <button type="button" id="pddk-f-pek-clear"
+                  onclick="clearPddkField('pddk-f-pekerjaan');document.getElementById('pddk-f-pek-dd').style.display='none'"
+                  style="display:none;position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:var(--text3);padding:4px;line-height:1">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+                <div id="pddk-f-pek-dd" class="mati-suggest" style="display:none" onmousedown="event.preventDefault()"></div>
+              </div>
+            </div>
+            <!-- Row 5: Usia range -->
+            <div>
+              <div class="fl">Rentang Usia (tahun)</div>
+              <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+                <div style="display:flex;align-items:center;gap:8px;flex:1;min-width:200px">
+                  <input type="number" class="fc" id="pddk-f-usia-min" placeholder="Min" min="0" max="150"
+                    oninput="debouncePddkFilter()" style="text-align:center;max-width:90px"/>
+                  <span style="color:var(--text3);font-weight:700;flex-shrink:0">—</span>
+                  <input type="number" class="fc" id="pddk-f-usia-max" placeholder="Maks" min="0" max="150"
+                    oninput="debouncePddkFilter()" style="text-align:center;max-width:90px"/>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:4px;min-width:175px">
+                  <label class="fl" for="pddk-f-usia-tanggal" style="margin:0">Tanggal acuan usia</label>
+                  <input type="date" class="fc" id="pddk-f-usia-tanggal" onchange="runPddkFilter()"/>
+                  <span style="font-size:10px;color:var(--text3)">Kosong = hitung usia hari ini</span>
+                </div>
+                <!-- Quick-pick usia preset chips -->
+                <div style="display:flex;gap:6px;flex-wrap:wrap" id="pddk-usia-presets">
+                  <button type="button" class="pddk-preset-chip" data-min="0" data-max="5" onclick="setUsiaPreset(0,5)"><span>0-5</span><span class="preset-count">0</span></button>
+                  <button type="button" class="pddk-preset-chip" data-min="6" data-max="16" onclick="setUsiaPreset(6,16)"><span>6-16</span><span class="preset-count">0</span></button>
+                  <button type="button" class="pddk-preset-chip" data-min="18" data-max="35" onclick="setUsiaPreset(18,35)"><span>18-35</span><span class="preset-count">0</span></button>
+                  <button type="button" class="pddk-preset-chip" data-min="36" data-max="60" onclick="setUsiaPreset(36,60)"><span>36-60</span><span class="preset-count">0</span></button>
+                  <button type="button" class="pddk-preset-chip" data-min="61" data-max="150" onclick="setUsiaPreset(61,150)"><span>&gt;60</span><span class="preset-count">0</span></button>
+                  <button type="button" class="pddk-preset-chip" data-min="17" data-max="17" onclick="setUsiaPreset(17,17)"><span>17 th</span><span class="preset-count">0</span></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th style="width:13%">NIK</th><th style="width:27%">Nama Lengkap</th><th style="width:7%">JK</th><th style="width:13%">Usia</th><th style="width:12%">Hub. KK</th><th style="width:12%">Status Kawin</th><th style="width:16%">Aksi</th></tr></thead>
+              <tbody id="pddk-tb"></tbody>
+            </table>
+          </div>
+          <div class="pag" id="pddk-pag"></div>
+        </div>
+      </div>
+
+      <!-- SEMENTARA -->
+      <div class="page" id="page-sementara">
+        <div class="sec-head">
+          <div><div class="sec-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Penduduk Sementara</div><div class="sec-sub">Warga berdomisili sementara</div></div>
+          <button class="btn btn-primary" onclick="openSemForm()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            Tambah
+          </button>
+        </div>
+        <div class="sem-group-grid" id="sem-group-cards">
+          <button type="button" class="sem-group-card sem-group-kost" id="sem-card-kost" onclick="switchSemGroup('kost_sendiri')" aria-pressed="false">
+            <span class="sem-group-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3.5"/><path d="M5 21v-1a7 7 0 0 1 14 0v1"/></svg></span>
+            <span class="sem-group-copy"><strong>Kost / Sendiri</strong></span>
+            <span class="sem-group-count" id="sem-count-kost">0</span>
+          </button>
+          <button type="button" class="sem-group-card sem-group-kontrak" id="sem-card-kontrak" onclick="switchSemGroup('kontrak_keluarga')" aria-pressed="false">
+            <span class="sem-group-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M6 21v-1a6 6 0 0 1 12 0v1"/><circle cx="5" cy="10" r="2"/><path d="M1.5 19v-1a3.5 3.5 0 0 1 4.2-3.4"/><circle cx="19" cy="10" r="2"/><path d="M22.5 19v-1a3.5 3.5 0 0 0-4.2-3.4"/></svg></span>
+            <span class="sem-group-copy"><strong>Kontrak / Keluarga</strong></span>
+            <span class="sem-group-count" id="sem-count-kontrak">0</span>
+          </button>
+        </div>
+
+        <div class="card" id="sem-table-card" style="display:none">
+          <div class="card-h">
+            <div class="card-title" id="sem-table-title">Daftar Penduduk Sementara</div>
+            <div class="filters">
+              <input class="fc" style="width:220px" placeholder="Cari NIK / Nama..." oninput="renderSem(true)" id="sem-q"/>
+            </div>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead id="sem-thead"></thead>
+              <tbody id="sem-tb"></tbody>
+            </table>
+          </div>
+          <div class="pag" id="sem-pag"></div>
+        </div>
+      </div>
+
+      <!-- KELAHIRAN -->
+      <div class="page" id="page-kelahiran">
+        <div class="sec-head">
+          <div><div class="sec-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6"/><path d="M9 16h6"/><path d="M8 7a4 4 0 018 0"/><circle cx="12" cy="11" r="7"/><path d="M9 19v2"/><path d="M15 19v2"/><path d="M9 4.5C9.5 3 11 2 12.5 2"/></svg>Kelahiran</div><div class="sec-sub">Pencatatan peristiwa kelahiran</div></div>
+          <button class="btn btn-primary" onclick="openMd('md-lahir');resetF('lahir')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            Catat Kelahiran
+          </button>
+        </div>
+        <div class="card">
+          <div class="card-h event-card-h">
+            <div class="filters event-search">
+              <input class="fc" placeholder="Cari nama bayi / ibu / ayah / No. KK..." oninput="renderLahir(true)" id="lahir-q"/>
+            </div>
+            <div class="event-period" id="lahir-period"></div>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Nama Bayi</th><th>JK</th><th>Tgl. Lahir</th><th>Tempat</th><th>Nama Ibu</th><th>Nama Ayah</th><th>No. KK</th><th>Penolong</th><th>Aksi</th></tr></thead>
+              <tbody id="lahir-tb"></tbody>
+            </table>
+          </div>
+          <div class="pag" id="lahir-pag"></div>
+        </div>
+      </div>
+
+      <!-- KEMATIAN -->
+      <div class="page" id="page-kematian">
+        <div class="sec-head">
+          <div><div class="sec-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21h16"/><path d="M7 21V8a5 5 0 0110 0v13"/><path d="M9 12h6"/><path d="M9 16h6"/></svg>Kematian</div><div class="sec-sub">Pencatatan peristiwa kematian</div></div>
+          <button class="btn btn-primary" onclick="openMd('md-mati');resetF('mati')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            Catat Kematian
+          </button>
+        </div>
+        <div class="card">
+          <div class="card-h event-card-h">
+            <div class="filters event-search">
+              <input class="fc" placeholder="Cari NIK / Nama..." oninput="renderMati(true)" id="mati-q"/>
+            </div>
+            <div class="event-period" id="mati-period"></div>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>NIK</th><th>Nama</th><th>JK</th><th>Tgl. Meninggal</th><th>Usia</th><th>Tempat</th><th>Sebab</th><th>No. KK</th><th>Aksi</th></tr></thead>
+              <tbody id="mati-tb"></tbody>
+            </table>
+          </div>
+          <div class="pag" id="mati-pag"></div>
+        </div>
+      </div>
+
+      <!-- MOBILITAS -->
+      <div class="page" id="page-mobilitas">
+        <div class="sec-head">
+          <div><div class="sec-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 3 4 4-4 4" /><path d="M20 7H4" /><path d="m8 21-4-4 4-4" /><path d="M4 17h16" /></svg>Mobilitas Penduduk</div><div class="sec-sub">Pindah masuk & keluar</div></div>
+          <div class="mob-actions">
+            <button type="button" class="mob-action-btn mob-action-in" onclick="openMob('masuk')" aria-label="Catat Pindah Masuk">
+              <span class="mob-action-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 5 7 7-7 7"/></svg></span>
+              <span class="mob-action-label">Pindah Masuk</span>
+              <svg class="mob-action-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <button type="button" class="mob-action-btn mob-action-out" onclick="openMob('keluar')" aria-label="Catat Pindah Keluar">
+              <span class="mob-action-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H5"/><path d="m11 5-7 7 7 7"/></svg></span>
+              <span class="mob-action-label">Pindah Keluar</span>
+              <svg class="mob-action-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3 Interactive Gradient Cards (Filter Mutasi) -->
+        <div class="mob-filter-cards" id="mob-filter-cards">
+          <!-- Card 1: Semua Mutasi (100% width, gradient blue-indigo) -->
+          <div class="mob-card mob-card-all" id="mob-card-all" onclick="switchMobTab('semua')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();switchMobTab('semua')}" aria-label="Semua Mutasi">
+            <div class="mob-card-glow"></div>
+            <div class="mob-card-content">
+              <div class="mob-card-left">
+                <div class="mob-card-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m16 3 4 4-4 4"/>
+                    <path d="M20 7H4"/>
+                    <path d="m8 21-4-4 4-4"/>
+                    <path d="M4 17h16"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="mob-card-title">Semua Mutasi</div>
+                  <div class="mob-card-sub">Seluruh riwayat perpindahan penduduk</div>
+                </div>
+              </div>
+              <div class="mob-card-right">
+                <div class="mob-card-stat">
+                  <span class="mob-card-count" id="mob-count-all">0</span>
+                  <span class="mob-card-unit">Data</span>
+                </div>
+                <div class="mob-card-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Aktif</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards Row: Pindah Masuk & Pindah Keluar (side by side horizontally) -->
+          <div class="mob-cards-row">
+            <!-- Card 2: Pindah Masuk (Left, gradient emerald-green) -->
+            <div class="mob-card mob-card-masuk" id="mob-card-masuk" onclick="switchMobTab('masuk')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();switchMobTab('masuk')}" aria-label="Pindah Masuk">
+              <div class="mob-card-glow"></div>
+              <div class="mob-card-content">
+                <div class="mob-card-head">
+                  <div class="mob-card-icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 4v12"/>
+                      <polyline points="7 11 12 16 17 11"/>
+                      <path d="M4 20h16"/>
+                    </svg>
+                  </div>
+                  <div class="mob-card-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Aktif</span>
+                  </div>
+                </div>
+                <div class="mob-card-body">
+                  <div class="mob-card-title">Pindah Masuk</div>
+                  <div class="mob-card-sub">Warga baru datang masuk ke desa</div>
+                  <div class="mob-card-stat">
+                    <span class="mob-card-count" id="mob-count-masuk">0</span>
+                    <span class="mob-card-unit">Data</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3: Pindah Keluar (Right, gradient rose-red) -->
+            <div class="mob-card mob-card-keluar" id="mob-card-keluar" onclick="switchMobTab('keluar')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();switchMobTab('keluar')}" aria-label="Pindah Keluar">
+              <div class="mob-card-glow"></div>
+              <div class="mob-card-content">
+                <div class="mob-card-head">
+                  <div class="mob-card-icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 16V4"/>
+                      <polyline points="7 9 12 4 17 9"/>
+                      <path d="M4 20h16"/>
+                    </svg>
+                  </div>
+                  <div class="mob-card-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Aktif</span>
+                  </div>
+                </div>
+                <div class="mob-card-body">
+                  <div class="mob-card-title">Pindah Keluar</div>
+                  <div class="mob-card-sub">Warga pindah ke luar wilayah desa</div>
+                  <div class="mob-card-stat">
+                    <span class="mob-card-count" id="mob-count-keluar">0</span>
+                    <span class="mob-card-unit">Data</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="mob-table-card" style="display:none">
+          <div class="card-h">
+            <div class="card-title" id="mob-table-title">Daftar Semua Mutasi</div>
+            <div class="filters">
+              <input class="fc" style="width:220px" placeholder="Cari NIK / Nama..." oninput="renderMob(true)" id="mob-q"/>
+            </div>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Tgl. Pindah</th><th>Jenis</th><th>NIK</th><th>Nama</th><th>JK</th><th>Asal/Tujuan</th><th>Alasan</th><th>KK Asal</th><th>Aksi</th></tr></thead>
+              <tbody id="mob-tb"></tbody>
+            </table>
+          </div>
+          <div class="pag" id="mob-pag"></div>
+        </div>
+      </div>
+
+      <!-- LAPORAN -->
+      <div class="page" id="page-laporan">
+        <div class="sec-head">
+          <div><div class="sec-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>Laporan</div><div class="sec-sub">Laporan kependudukan desa</div></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap" class="no-print">
+            <button class="btn btn-primary" onclick="genLaporan()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><polyline points="9,11 12,14 22,4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+              Buat Laporan
+            </button>
+            <button class="btn btn-secondary" onclick="printLaporan()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><polyline points="6,9 6,2 18,2 18,9"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              Cetak
+            </button>
+          </div>
+        </div>
+        <div class="card no-print" style="margin-bottom:14px">
+          <div class="card-body">
+            <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end">
+              <div class="fg" style="margin:0">
+                <label class="fl">Jenis Laporan</label>
+                <select class="fc" id="lap-jenis" style="width:180px" onchange="updLapPeriod()">
+                  <option value="bulanan">Laporan Bulanan</option>
+                  <option value="tahunan">Laporan Tahunan</option>
+                  <option value="profil">Profil Desa</option>
+                </select>
+              </div>
+              <div class="fg" style="margin:0" id="lap-bln-wrap">
+                <label class="fl">Bulan</label>
+                <select class="fc" id="lap-bln" style="width:130px">
+                  <option value="1">Januari</option><option value="2">Februari</option><option value="3">Maret</option>
+                  <option value="4">April</option><option value="5">Mei</option><option value="6">Juni</option>
+                  <option value="7">Juli</option><option value="8">Agustus</option><option value="9">September</option>
+                  <option value="10">Oktober</option><option value="11">November</option><option value="12">Desember</option>
+                </select>
+              </div>
+              <div class="fg" style="margin:0">
+                <label class="fl">Tahun</label>
+                <input class="fc" id="lap-thn" type="number" style="width:90px" placeholder="2025"/>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="lap-out"></div>
+      </div>
+
+      <!-- USERS -->
+      <div class="page" id="page-users">
+        <div class="sec-head">
+          <div><div class="sec-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Manajemen Pengguna</div><div class="sec-sub">Kelola akun petugas</div></div>
+          <button class="btn btn-primary" onclick="openMd('md-user');resetF('user')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            Tambah Pengguna
+          </button>
+        </div>
+        <div class="card">
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Username</th><th>Nama</th><th>Jabatan</th><th>Role</th><th>Status</th><th>Aksi</th></tr></thead>
+              <tbody id="user-tb"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- BACKUP -->
+      <div class="page" id="page-backup">
+        <div class="sec-head">
+          <div><div class="sec-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 102.13-9.36L1 10"/></svg>Backup & Restore</div><div class="sec-sub">Cadangan data sistem</div></div>
+        </div>
+        <div class="g2">
+          <div class="card">
+            <div class="card-h"><div class="card-title">Export Data</div></div>
+            <div class="card-body">
+              <p style="font-size:13px;color:var(--text2);margin-bottom:14px">Unduh data sistem dalam format JSON.</p>
+              <div style="display:flex;flex-direction:column;gap:8px">
+                <button class="btn btn-primary" onclick="exportData('all')">Unduh Semua Data</button>
+                <button class="btn btn-secondary" onclick="exportData('penduduk')">Unduh Data Penduduk</button>
+                <button class="btn btn-secondary" onclick="exportData('kk')">Unduh Data KK</button>
+              </div>
+            </div>
+          </div>
+          <div class="card" id="backup-import-card">
+            <div class="card-h"><div class="card-title">Import Data</div></div>
+            <div class="card-body">
+              <div class="alert alert-warn">Backup data sebelum import. Data akan digabung dengan yang ada.</div>
+              <label class="btn btn-secondary" style="cursor:pointer">
+                Pilih File JSON
+                <input type="file" accept=".json" onchange="importData(event)" style="display:none"/>
+              </label>
+            </div>
+          </div>
+        </div>
+        <div class="card" id="backup-fb-card" style="margin-top:14px">
+          <div class="card-h"><div class="card-title">Status Firebase Realtime Database</div></div>
+          <div class="card-body" id="fb-status-detail"><div class="spin-wrap"><div class="spinner"></div></div></div>
+        </div>
+      </div>
+
+    </div><!-- /content -->
+  </div><!-- /main -->
+
+  <!-- BOTTOM NAVIGATION (Mobile Only) -->
+  <div id="bottom-nav" style="display:none">
+    <a class="bn-item" href="#dashboard" data-page="dashboard">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      <span>Dashboard</span>
+    </a>
+    <div class="bn-item" onclick="showSubmenu('penduduk')" data-page="penduduk">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+      <span>Penduduk</span>
+    </div>
+    <div class="bn-item" onclick="showSubmenu('peristiwa')" data-page="peristiwa">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <span>Peristiwa</span>
+    </div>
+    <a class="bn-item" href="#laporan" data-page="laporan">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10,9 9,9 8,9"/></svg>
+      <span>Laporan</span>
+    </a>
+    <div class="bn-item" id="bn-sistem" onclick="showSubmenu('sistem')" data-page="sistem">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+      <span>Sistem</span>
+    </div>
+  </div>
+
+  <!-- SUBMENU MODAL -->
+  <div class="mo" id="submenu-modal">
+    <div class="submenu-content">
+      <div class="submenu-handle"></div>
+      <div class="submenu-header">
+        <span id="submenu-title">Menu</span>
+        <button class="submenu-close" onclick="closeSubmenu()">✕</button>
+      </div>
+      <div id="submenu-list"></div>
+    </div>
+  </div>
+
+</div><!-- /app -->
+
+<!-- MODALS -->
+
+<!-- KK -->
+<div class="mo" id="md-kk">
+  <div class="md" style="max-width:560px">
+    <div class="md-head"><div class="md-title" id="md-kk-t">Tambah Kartu Keluarga</div><button class="md-x" onclick="closeMd('md-kk')">✕</button></div>
+    <div class="md-body">
+      <input type="hidden" id="kk-id"/>
+      <div class="fr"><div class="fg"><label class="fl">No. KK *</label><input class="fc" id="kk-nokk" placeholder="16 digit" maxlength="16"/></div><div class="fg"><label class="fl">Kepala Keluarga *</label><input class="fc" id="kk-kepala" placeholder="Nama"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Dusun</label><input class="fc" id="kk-dusun" placeholder="Opsional"/></div><div class="fg"><label class="fl">RT / RW *</label><div style="display:flex;gap:8px">
+        <select class="fc" id="kk-rt">
+          <option value="">RT</option>
+          <option value="000">000</option>
+          <option value="001">001</option>
+          <option value="002">002</option>
+          <option value="003">003</option>
+        </select>
+        <select class="fc" id="kk-rw">
+          <option value="">RW</option>
+          <option value="001">001</option>
+          <option value="002">002</option>
+          <option value="003">003</option>
+          <option value="004">004</option>
+          <option value="005">005</option>
+          <option value="006">006</option>
+          <option value="007">007</option>
+        </select>
+      </div></div></div>
+      <div class="fg"><label class="fl">Alamat Lengkap</label><input class="fc" id="kk-alamat" placeholder="Jl. ..."/></div>
+      <div class="fr"><div class="fg"><label class="fl">Status KK</label><select class="fc" id="kk-status"><option value="Aktif">Aktif</option><option value="Tidak Aktif">Tidak Aktif</option></select></div><div class="fg"><label class="fl">Tgl. Diterbitkan</label><input class="fc" type="date" id="kk-tglterbit"/></div></div>
+    </div>
+    <div class="md-foot"><button class="btn btn-secondary" onclick="closeMd('md-kk')">Batal</button><button class="btn btn-primary" onclick="saveKK()">Simpan</button></div>
+  </div>
+</div>
+
+<!-- PENDUDUK -->
+<div class="mo" id="md-pddk">
+  <div class="md" style="max-width:600px">
+    <div class="md-head"><div class="md-title" id="md-pddk-t">Tambah Data Penduduk</div><button class="md-x" onclick="closeMd('md-pddk')">✕</button></div>
+    <div class="md-body">
+      <input type="hidden" id="pddk-id"/>
+      <div id="pddk-mob-box" class="infobox" style="display:none">Data dari catatan pindah masuk. Lengkapi kolom di bawah.</div>
+      <div class="fr"><div class="fg"><label class="fl">No. KK *</label><input class="fc" id="pddk-nokk" placeholder="No. KK" oninput="syncPddkByKK()"/></div><div class="fg"><label class="fl">Hubungan KK</label><select class="fc" id="pddk-hubkk" onchange="autoJkByHub()"></select></div></div>
+      <div class="fr"><div class="fg"><label class="fl">NIK *</label><input class="fc" id="pddk-nik" placeholder="16 digit" maxlength="16"/></div><div class="fg"><label class="fl">Nama Lengkap *</label><input class="fc" id="pddk-nama" placeholder="Sesuai KTP"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">RT</label><select class="fc" id="pddk-rt" disabled style="background:var(--bg3)">
+        <option value="">Terisi otomatis</option>
+        <option value="000">000</option>
+        <option value="001">001</option>
+        <option value="002">002</option>
+        <option value="003">003</option>
+      </select></div><div class="fg"><label class="fl">RW</label><select class="fc" id="pddk-rw" disabled style="background:var(--bg3)">
+        <option value="">Terisi otomatis</option>
+        <option value="001">001</option>
+        <option value="002">002</option>
+        <option value="003">003</option>
+        <option value="004">004</option>
+        <option value="005">005</option>
+        <option value="006">006</option>
+        <option value="007">007</option>
+      </select></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Alamat Lengkap</label><input class="fc" id="pddk-alamat" placeholder="Terisi otomatis dari Kartu Keluarga" readonly style="background:var(--bg3)"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Jenis Kelamin *</label><select class="fc" id="pddk-jk2"><option value="L">Laki-laki</option><option value="P">Perempuan</option></select></div><div class="fg"><label class="fl">Tempat Lahir *</label><input class="fc" id="pddk-tmplahir" placeholder="Kota/Kabupaten"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Tanggal Lahir *</label><input class="fc" type="date" id="pddk-tgllahir" onchange="autoSetPendidikanByUsia()"/></div><div class="fg"><label class="fl">Agama *</label><select class="fc" id="pddk-agama"><option value="Islam">Islam</option><option value="Kristen">Kristen</option><option value="Katolik">Katolik</option><option value="Hindu">Hindu</option><option value="Buddha">Buddha</option><option value="Konghucu">Konghucu</option></select></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Status Perkawinan</label><select class="fc" id="pddk-kawin"><option value="Belum Kawin">Belum Kawin</option><option value="Kawin">Kawin</option><option value="Cerai Hidup">Cerai Hidup</option><option value="Cerai Mati">Cerai Mati</option></select></div><div class="fg"><label class="fl">Pendidikan Terakhir</label><select class="fc" id="pddk-pendidikan"><option value="Tidak/Belum Sekolah">Tidak/Belum Sekolah</option><option value="Belum Tamat SD/Sederajat">Belum Tamat SD/Sederajat</option><option value="Tamat SD/Sederajat">Tamat SD/Sederajat</option><option value="SLTP/Sederajat">SLTP/Sederajat</option><option value="SLTA/Sederajat">SLTA/Sederajat</option><option value="Diploma I/II">Diploma I/II</option><option value="Akademi/Diploma III/S. Muda">Akademi/Diploma III/S. Muda</option><option value="Diploma IV/Strata I">Diploma IV/Strata I</option><option value="Strata II">Strata II</option><option value="Strata III">Strata III</option></select></div></div>
+      <div class="fr"><div class="fg" style="position:relative;z-index:40"><label class="fl">Pekerjaan</label><input class="fc" id="pddk-pekerjaan" placeholder="Ketik untuk mencari, lalu pilih dari daftar" autocomplete="off" oninput="updPddkKerjaSearch()" onfocus="updPddkKerjaSearch()" onblur="setTimeout(()=>{const x=document.getElementById('pddk-kerja-dd');if(x)x.style.display='none'},180)"/><div id="pddk-kerja-dd" class="mati-suggest" style="display:none" onmousedown="event.preventDefault()"></div></div><div class="fg"><label class="fl">Golongan Darah</label><select class="fc" id="pddk-goldar"><option value="-">Tidak Tahu</option><option value="A">A</option><option value="B">B</option><option value="AB">AB</option><option value="O">O</option></select></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Asal Daerah (jika pindah)</label><input class="fc" id="pddk-asal" placeholder="Dari daerah mana"/></div><div class="fg"><label class="fl">Status Penduduk</label><select class="fc" id="pddk-sts"><option value="Aktif">Aktif</option><option value="Meninggal">Meninggal</option><option value="Pindah">Pindah</option></select></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Nama Ayah <span style="color:var(--text3);font-weight:500">(opsional)</span></label><input class="fc" id="pddk-ayah" placeholder="Nama ayah kandung"/></div><div class="fg"><label class="fl">Nama Ibu <span style="color:var(--text3);font-weight:500">(opsional)</span></label><input class="fc" id="pddk-ibu" placeholder="Nama ibu kandung"/></div></div>
+
+      <!-- DISABILITAS — checkbox berlapis: opsi ragam baru muncul kalau master
+           dicentang, sub-opsi sensorik baru muncul kalau ragam Sensorik dicentang -->
+      <div class="fg" style="margin-top:4px">
+        <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-weight:700;font-size:13px">
+          <input type="checkbox" id="pddk-disabilitas" onchange="toggleDisabilitasBox()" style="width:16px;height:16px;accent-color:var(--blue)"/>
+          Penyandang Disabilitas
+        </label>
+        <div id="pddk-disabilitas-box" style="display:none;margin-top:10px;padding:12px;background:var(--bg3);border-radius:10px">
+          <div class="fl" style="margin-bottom:8px">Ragam Disabilitas (bisa pilih lebih dari satu)</div>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer">
+              <input type="checkbox" class="pddk-ragam-cb" value="fisik" style="width:15px;height:15px;accent-color:var(--blue)"/>
+              Disabilitas Fisik <span style="color:var(--text3)">(Tunadaksa)</span>
+            </label>
+            <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer">
+              <input type="checkbox" class="pddk-ragam-cb" value="sensorik" onchange="toggleSensorikBox()" style="width:15px;height:15px;accent-color:var(--blue)"/>
+              Disabilitas Sensorik <span style="color:var(--text3)">(Tunanetra/Tunarungu/Tunawicara)</span>
+            </label>
+            <div id="pddk-sensorik-box" style="display:none;margin-left:24px;padding:10px;background:var(--bg2);border-radius:8px">
+              <div style="display:flex;flex-wrap:wrap;gap:10px">
+                <label style="display:flex;align-items:center;gap:6px;font-size:12px;cursor:pointer"><input type="checkbox" class="pddk-sensorik-cb" value="netra" style="width:14px;height:14px;accent-color:var(--blue)"/>Netra/Buta</label>
+                <label style="display:flex;align-items:center;gap:6px;font-size:12px;cursor:pointer"><input type="checkbox" class="pddk-sensorik-cb" value="rungu" style="width:14px;height:14px;accent-color:var(--blue)"/>Rungu</label>
+                <label style="display:flex;align-items:center;gap:6px;font-size:12px;cursor:pointer"><input type="checkbox" class="pddk-sensorik-cb" value="wicara" style="width:14px;height:14px;accent-color:var(--blue)"/>Wicara</label>
+                <label style="display:flex;align-items:center;gap:6px;font-size:12px;cursor:pointer"><input type="checkbox" class="pddk-sensorik-cb" value="runguWicara" style="width:14px;height:14px;accent-color:var(--blue)"/>Rungu-Wicara</label>
+              </div>
+            </div>
+            <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer">
+              <input type="checkbox" class="pddk-ragam-cb" value="mental" style="width:15px;height:15px;accent-color:var(--blue)"/>
+              Disabilitas Mental <span style="color:var(--text3)">(Tunalaras)</span>
+            </label>
+            <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer">
+              <input type="checkbox" class="pddk-ragam-cb" value="intelektual" style="width:15px;height:15px;accent-color:var(--blue)"/>
+              Disabilitas Intelektual <span style="color:var(--text3)">(Tunagrahita)</span>
+            </label>
+            <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer">
+              <input type="checkbox" class="pddk-ragam-cb" value="lainnya" onchange="toggleDisabilitasLainnyaBox()" style="width:15px;height:15px;accent-color:var(--blue)"/>
+              Lainnya
+            </label>
+            <input class="fc" id="pddk-disabilitas-lainnya" placeholder="Sebutkan kondisi lainnya" style="display:none"/>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="md-foot"><button class="btn btn-secondary" onclick="closeMd('md-pddk')">Batal</button><button class="btn btn-primary" onclick="savePddk()">Simpan</button></div>
+  </div>
+</div>
+
+<!-- SEMENTARA -->
+<div class="mo" id="md-sem">
+  <div class="md">
+    <div class="md-head"><div class="md-title">Penduduk Sementara</div><button class="md-x" onclick="closeMd('md-sem')">✕</button></div>
+    <div class="md-body">
+      <input type="hidden" id="sem-id"/>
+      <div class="fg"><label class="fl">Kelompok Domisili *</label><select class="fc" id="sem-kelompok" onchange="toggleSemGroupFields()"><option value="kost_sendiri">Kost / Sendiri</option><option value="kontrak_keluarga">Kontrak / Keluarga</option></select></div>
+      <div class="fr"><div class="fg"><label class="fl">NIK *</label><input class="fc" id="sem-nik" maxlength="16"/></div><div class="fg"><label class="fl">Nama *</label><input class="fc" id="sem-nama"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Jenis Kelamin</label><select class="fc" id="sem-jk"><option value="L">Laki-laki</option><option value="P">Perempuan</option></select></div><div class="fg"><label class="fl">Asal Daerah *</label><input class="fc" id="sem-asal"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Tujuan Domisili</label><input class="fc" id="sem-tujuan" placeholder="Bekerja/Sekolah/dll"/></div><div class="fg"><label class="fl">Tgl. Masuk</label><input class="fc" type="date" id="sem-masuk"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Tgl. Keluar (Est.)</label><input class="fc" type="date" id="sem-keluar"/></div><div class="fg"><label class="fl">No. Telepon</label><input class="fc" id="sem-telp" placeholder="08xx"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">RT *</label><input class="fc" id="sem-rt" maxlength="3" inputmode="numeric" placeholder="001"/></div><div class="fg"><label class="fl">RW *</label><input class="fc" id="sem-rw" maxlength="3" inputmode="numeric" placeholder="001"/></div></div>
+      <div class="fr" id="sem-nokk-wrap"><div class="fg"><label class="fl">No. KK *</label><input class="fc" id="sem-nokk" maxlength="16" inputmode="numeric" placeholder="16 digit"/></div><div class="fg" id="sem-hubkk-wrap"><label class="fl">SDHK *</label><select class="fc" id="sem-hubkk"><option value="">Pilih hubungan dalam KK</option><option value="Kepala Keluarga">Kepala Keluarga</option><option value="Istri">Istri</option><option value="Anak">Anak</option><option value="Menantu">Menantu</option><option value="Cucu">Cucu</option><option value="Orang Tua">Orang Tua</option><option value="Mertua">Mertua</option><option value="Famili Lain">Famili Lain</option><option value="Pembantu Rumah Tangga">Pembantu Rumah Tangga</option><option value="Penghuni Lain">Penghuni Lain</option></select></div></div>
+      <div class="fg"><label class="fl">Alamat Domisili</label><input class="fc" id="sem-alamat" placeholder="Alamat lengkap di desa"/></div>
+    </div>
+    <div class="md-foot"><button class="btn btn-secondary" onclick="closeMd('md-sem')">Batal</button><button class="btn btn-primary" onclick="saveSem()">Simpan</button></div>
+  </div>
+</div>
+
+<!-- KELAHIRAN -->
+<div class="mo" id="md-lahir">
+  <div class="md">
+    <div class="md-head"><div class="md-title">Catat Kelahiran</div><button class="md-x" onclick="closeMd('md-lahir')">✕</button></div>
+    <div class="md-body">
+      <input type="hidden" id="lahir-id"/>
+      <div class="fr"><div class="fg"><label class="fl">Nama Bayi *</label><input class="fc" id="lahir-nama"/></div><div class="fg"><label class="fl">Jenis Kelamin *</label><select class="fc" id="lahir-jk"><option value="L">Laki-laki</option><option value="P">Perempuan</option></select></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Tanggal Lahir *</label><input class="fc" type="date" id="lahir-tgl"/></div><div class="fg"><label class="fl">Tempat Lahir *</label><input class="fc" id="lahir-tmpat" placeholder="Kabupaten/Kota"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Nama Ibu *</label><input class="fc" id="lahir-ibu"/></div><div class="fg"><label class="fl">Nama Ayah <span style="color:var(--text3);font-weight:500">(opsional)</span></label><input class="fc" id="lahir-ayah" placeholder="Opsional"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">NIK Bayi <span style="color:var(--text3);font-weight:500">(opsional)</span></label><input class="fc" id="lahir-nik" maxlength="16" placeholder="Kosongkan = NIK sementara otomatis"/></div><div class="fg"><label class="fl">No. KK Orang Tua</label><input class="fc" id="lahir-nokk" placeholder="Anggota KK bertambah 1 jiwa" oninput="syncLahirOrtuByKK()"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Penolong</label><select class="fc" id="lahir-penolong"><option value="Dokter">Dokter</option><option value="Bidan">Bidan</option><option value="Dukun Bayi">Dukun Bayi</option><option value="Lainnya">Lainnya</option></select></div><div class="fg"><label class="fl">Berat (gram)</label><input class="fc" type="number" id="lahir-berat" placeholder="3200"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Panjang (cm)</label><input class="fc" type="number" id="lahir-pjg" placeholder="50"/></div></div>
+    </div>
+    <div class="md-foot"><button class="btn btn-secondary" onclick="closeMd('md-lahir')">Batal</button><button class="btn btn-primary" onclick="saveLahir()">Simpan</button></div>
+  </div>
+</div>
+
+<!-- KEMATIAN -->
+<div class="mo" id="md-mati">
+  <div class="md">
+    <div class="md-head"><div class="md-title">Catat Kematian</div><button class="md-x" onclick="closeMd('md-mati')">✕</button></div>
+    <div class="md-body">
+      <div id="mati-hint" class="infobox">Warga harus ada di <strong>Data Penduduk</strong> (aktif). Ketik <strong>NIK</strong> atau <strong>nama</strong>, pilih dari daftar, lalu isi tanggal, tempat, dan sebab meninggal.</div>
+      <div class="fg" style="position:relative;z-index:40">
+        <label class="fl">Cari NIK atau nama *</label>
+        <input class="fc" id="mati-cari" placeholder="Minimal 2 huruf (nama) atau 4 digit (NIK)" autocomplete="off" oninput="updMatiSearch()"/>
+        <div id="mati-suggest" class="mati-suggest" style="display:none" onmousedown="event.preventDefault()"></div>
+      </div>
+      <input type="hidden" id="mati-pddk-id"/>
+      <input type="hidden" id="mati-tgllahir"/>
+      <input type="hidden" id="mati-nik"/>
+      <input type="hidden" id="mati-nama"/>
+      <input type="hidden" id="mati-jk"/>
+      <input type="hidden" id="mati-nokk"/>
+      <input type="hidden" id="mati-usia"/>
+      <input type="hidden" id="mati-edit-id"/>
+      <div id="mati-preview" class="infobox" style="display:none;margin-top:0;background:var(--bg2);border-color:var(--bg3);color:var(--text);font-weight:600"></div>
+      <div class="fr"><div class="fg"><label class="fl">Tanggal meninggal *</label><input class="fc" type="date" id="mati-tgl" onchange="updMatiUsia()"/></div><div class="fg"><label class="fl">Usia saat meninggal</label><input class="fc" id="mati-usia-ro" readonly tabindex="-1" style="background:var(--bg3);cursor:default;color:var(--text)" placeholder="Terisi otomatis"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Tempat meninggal</label><input class="fc" id="mati-tmpat" placeholder="RS/Rumah/dll"/></div><div class="fg"><label class="fl">Sebab</label><input class="fc" id="mati-sebab" placeholder="Sakit/Kecelakaan/dll"/></div></div>
+    </div>
+    <div class="md-foot"><button class="btn btn-secondary" onclick="closeMd('md-mati')">Batal</button><button class="btn btn-primary" onclick="saveMati()">Simpan</button></div>
+  </div>
+</div>
+
+<!-- MOBILITAS -->
+<div class="mo" id="md-mob">
+  <div class="md" style="max-width:720px">
+    <div class="md-head"><div class="md-title" id="md-mob-t">Pindah Masuk</div><button class="md-x" onclick="closeMd('md-mob')">✕</button></div>
+    <div class="md-body">
+      <input type="hidden" id="mob-id"/>
+      <input type="hidden" id="mob-jenis" value="masuk"/>
+      <div id="mob-masuk-box" class="infobox">Setelah simpan, data pindah masuk otomatis dibuat ke Data Penduduk.</div>
+      <div id="mob-alasan-masuk-wrap">
+        <div class="fg"><label class="fl">Alasan Pindah Masuk *</label><select class="fc" id="mob-alasan-m" onchange="updMobInfo()"><option value="Menumpang KK">Menumpang KK (ikut keluarga)</option><option value="Pembuatan KK Baru">Pembuatan KK Baru (surat pindah)</option><option value="Lainnya">Lainnya</option></select></div>
+      </div>
+      <!-- Pindah masuk: form biasa (Menumpang / Lainnya) -->
+      <div id="mob-masuk-normal">
+        <div id="mob-kk-cari-wrap" class="fg" style="display:none;position:relative;z-index:40">
+          <label class="fl">Cari Nama/No. KK yang Ditumpangi</label>
+          <input class="fc" id="mob-kk-cari" placeholder="Ketik nama kepala keluarga / no. KK" autocomplete="off" oninput="updMobKkSearch()"/>
+          <div id="mob-kk-suggest" class="mati-suggest" style="display:none" onmousedown="event.preventDefault()"></div>
+        </div>
+        <div class="fr" id="mob-ident-wrap"><div class="fg"><label class="fl">NIK *</label><input class="fc" id="mob-nik" maxlength="16"/></div><div class="fg"><label class="fl">Nama *</label><input class="fc" id="mob-nama"/></div></div>
+        <div class="fr" id="mob-jk-wrap"><div class="fg"><label class="fl">Jenis Kelamin</label><select class="fc" id="mob-jk"><option value="L">Laki-laki</option><option value="P">Perempuan</option></select></div><div class="fg"><label class="fl" id="mob-asal-lbl">Asal Daerah *</label><input class="fc" id="mob-asal"/></div></div>
+        <div class="fr" id="mob-rtrw-wrap"><div class="fg"><label class="fl">RT</label><input class="fc" id="mob-rt" maxlength="3" placeholder="001"/></div><div class="fg"><label class="fl">RW</label><input class="fc" id="mob-rw" maxlength="3" placeholder="001"/></div></div>
+        <div class="fr" id="mob-nokk-wrap"><div class="fg"><label class="fl">No. KK Asal</label><input class="fc" id="mob-nokk-lama"/></div></div>
+      </div>
+      <!-- Pindah masuk: Pembuatan KK Baru — data KK sekali + tabel anggota -->
+      <div id="mob-masuk-batch" style="display:none">
+        <div class="infobox" style="margin-bottom:12px">Isi data KK <strong>sekali</strong> di bawah, lalu tambahkan semua anggota keluarga di tabel.</div>
+        <div class="fg"><label class="fl" id="mob-kk-lbl">No. KK Baru (akan dibuat) *</label><input class="fc" id="mob-kk-target" placeholder="16 digit"/></div>
+        <div class="fr"><div class="fg"><label class="fl">Asal Daerah *</label><input class="fc" id="mob-b-asal" placeholder="Kab/Kota asal"/></div><div class="fg"><label class="fl">Tanggal Pindah *</label><input class="fc" type="date" id="mob-b-tgl"/></div></div>
+        <div class="fr"><div class="fg"><label class="fl">RT *</label><input class="fc" id="mob-b-rt" maxlength="3" placeholder="001"/></div><div class="fg"><label class="fl">RW *</label><input class="fc" id="mob-b-rw" maxlength="3" placeholder="001"/></div></div>
+        <div class="fg"><label class="fl">Alamat Lengkap (domisili di desa) *</label><input class="fc" id="mob-b-alamat" placeholder="Alamat lengkap sesuai KK baru"/></div>
+        <div class="fg"><label class="fl">No. KK Asal</label><input class="fc" id="mob-b-nokk-lama" placeholder="Di wilayah asal"/></div>
+        <div style="overflow-x:auto;margin-top:12px;border:1px solid var(--bg3);border-radius:var(--rx)">
+          <table class="mob-batch-tbl" style="width:100%;border-collapse:collapse;font-size:12px">
+            <thead><tr style="background:var(--bg3)">
+              <th style="padding:8px;text-align:left;font-size:10px;font-weight:800">NIK *</th>
+              <th style="padding:8px;text-align:left;font-size:10px;font-weight:800">Nama *</th>
+              <th style="padding:8px;text-align:left;font-size:10px;font-weight:800">Tgl. Lahir *</th>
+              <th style="padding:8px;text-align:left;font-size:10px;font-weight:800">JK</th>
+              <th style="padding:8px;text-align:left;font-size:10px;font-weight:800">Hub. KK *</th>
+              <th style="padding:8px;width:36px"></th>
+            </tr></thead>
+            <tbody id="mob-batch-tbody"></tbody>
+          </table>
+        </div>
+        <button type="button" class="btn btn-secondary" style="margin-top:8px" onclick="addMobBatchRow()">+ Tambah baris anggota</button>
+      </div>
+      <div class="fr" id="mob-tgl-wrap"><div class="fg"><label class="fl">Tanggal Pindah *</label><input class="fc" type="date" id="mob-tgl"/></div></div>
+      <div id="mob-keluar-search-wrap" class="fg" style="display:none;position:relative;z-index:40">
+        <label class="fl">Cari NIK atau nama *</label>
+        <input class="fc" id="mob-keluar-cari" placeholder="Minimal 2 huruf (nama) atau 4 digit (NIK)" autocomplete="off" oninput="updMobKeluarSearch()"/>
+        <div id="mob-keluar-suggest" class="mati-suggest" style="display:none" onmousedown="event.preventDefault()"></div>
+      </div>
+      <div id="mob-keluar-wrap" style="display:none">
+        <div class="fg"><label class="fl">Alasan Pindah Keluar</label><input class="fc" id="mob-alasan-k" placeholder="Pekerjaan/Ikut keluarga/dll"/></div>
+        <div class="fg"><label class="fl">Alamat/Daerah Tujuan</label><input class="fc" id="mob-tujuan" placeholder="Pindah ke mana"/></div>
+      </div>
+    </div>
+    <div class="md-foot"><button class="btn btn-secondary" onclick="closeMd('md-mob')">Batal</button><button class="btn btn-primary" onclick="saveMob()">Simpan</button></div>
+  </div>
+</div>
+
+<!-- USER -->
+<div class="mo" id="md-user">
+  <div class="md">
+    <div class="md-head"><div class="md-title" id="md-user-t">Tambah Pengguna</div><button class="md-x" onclick="closeMd('md-user')">✕</button></div>
+    <div class="md-body">
+      <input type="hidden" id="user-id"/>
+      <div class="fr"><div class="fg"><label class="fl">Username *</label><input class="fc" id="user-uname"/></div><div class="fg"><label class="fl">Password *</label><input class="fc" type="password" id="user-pass" placeholder="Kosongkan jika tidak diubah"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Nama Lengkap *</label><input class="fc" id="user-nama"/></div><div class="fg"><label class="fl">Jabatan</label><input class="fc" id="user-jabatan" placeholder="Sekretaris/Kaur/dll"/></div></div>
+      <div class="fr"><div class="fg"><label class="fl">Role</label><select class="fc" id="user-role"><option value="operator">Operator</option><option value="admin">Admin</option></select></div><div class="fg"><label class="fl">Status</label><select class="fc" id="user-sts"><option value="aktif">Aktif</option><option value="nonaktif">Nonaktif</option></select></div></div>
+    </div>
+    <div class="md-foot"><button class="btn btn-secondary" onclick="closeMd('md-user')">Batal</button><button class="btn btn-primary" onclick="saveUser()">Simpan</button></div>
+  </div>
+</div>
+
+<!-- DETAIL MODAL (Penduduk / Kelahiran / Kematian / Sementara / Mobilitas) -->
+<div class="mo" id="md-detail">
+  <div class="md" id="md-detail-box" style="max-width:460px">
+    <div class="md-head">
+      <div class="dn-titlebox">
+        <button type="button" class="dn-back" id="md-detail-back" hidden aria-label="Kembali" onclick="detailNavBack()">
+          <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <div class="md-title" id="md-detail-title">Detail</div>
+      </div>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:5px"><button class="md-x" onclick="closeMd('md-detail')">✕</button><div id="md-detail-tag"></div></div>
+      <nav class="dn-crumbs" id="md-detail-nav" aria-label="Riwayat detail yang dibuka" hidden></nav>
+    </div>
+    <div class="md-body" id="md-detail-body"></div>
+    <div class="md-foot" id="md-detail-foot" hidden></div>
+  </div>
+</div>
+
+<!-- KONFIRMASI -->
+<div class="mo" id="md-confirm">
+  <div class="md" style="max-width:320px">
+    <div class="md-head"><div class="md-title">Konfirmasi Hapus</div><button class="md-x" onclick="closeMd('md-confirm')">✕</button></div>
+    <div class="md-body" id="confirm-body"><p style="font-size:14px;color:var(--text2)" id="confirm-msg"></p></div>
+    <div class="md-foot"><button class="btn btn-secondary" onclick="closeMd('md-confirm')">Batal</button><button class="btn btn-danger" id="confirm-ok">Hapus</button></div>
+  </div>
+</div>
+
+<!-- DUPLIKAT WARNING MODAL -->
+<div class="mo" id="md-dup">
+  <div class="md" style="max-width:420px">
+    <div class="md-head" style="border-color:var(--red-xs)">
+      <div class="md-title" style="color:var(--red);display:flex;align-items:center;gap:6px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:16px;height:16px"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        Data Duplikat Terdeteksi
+      </div>
+      <button class="md-x" onclick="closeMd('md-dup')">✕</button>
+    </div>
+    <div class="md-body" id="dup-modal-body"></div>
+    <div class="md-foot">
+      <button class="btn btn-primary" onclick="closeMd('md-dup')">Mengerti, Tutup</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast-box"></div>
+
+<!-- =====================================================
+     FIREBASE REALTIME DATABASE + APP SCRIPT
+===================================================== -->
+<script>
+  if (window.location.protocol === 'file:') {
+    window.addEventListener('DOMContentLoaded', () => {
+      const banner = document.createElement('div');
+      banner.style.cssText = 'position:fixed;top:0;left:0;right:0;background:#e11d48;color:#fff;padding:12px 18px;font-family:system-ui,-apple-system,sans-serif;font-size:13px;font-weight:600;text-align:center;z-index:999999;box-shadow:0 4px 14px rgba(0,0,0,.25);line-height:1.5;';
+      banner.innerHTML = '⚠️ <strong>Pemberitahuan:</strong> Aplikasi berbasis Modular ES Modules tidak dapat dijalankan via protokol <code>file://</code> (klik ganda file di Windows) karena batasan keamanan CORS browser modern.<br/>Silakan buka melalui local web server (misalnya: ekstensi <strong>Live Server</strong> di VS Code, atau jalankan <code>npx serve</code> di terminal) atau akses melalui deployment <strong>Netlify</strong>.';
+      document.body.prepend(banner);
+    });
+  }
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

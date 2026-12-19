@@ -1,0 +1,23 @@
+{
+  "name": "DigiNduk — Sistem Informasi Kependudukan Desa",
+  "short_name": "DigiNduk",
+  "description": "Sistem Informasi Kependudukan Desa. Kelola data penduduk, kartu keluarga, dan peristiwa kependudukan secara digital.",
+  "lang": "id",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#007aff",
+  "theme_color": "#007aff",
+  "categories": ["government", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

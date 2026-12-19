@@ -1,0 +1,36 @@
+/* ── Android/Chrome critical fixes ──────────────── */
+html{
+  height:100%;
+  overflow:hidden;
+  /* Prevent elastic overscroll on Android */
+  overscroll-behavior:none;
+  /* Prevent font boosting on Android */
+  text-size-adjust:100%;-webkit-text-size-adjust:100%;
+}
+body{
+  font-family:'Figtree',sans-serif;
+  background:var(--bg);color:var(--text);
+  /* Lock body scroll — only #content scrolls */
+  overflow:hidden;
+  /* Full height without address-bar jump: dvh → vh fallback */
+  height:100vh;
+  height:100dvh;
+  /* Prevent overscroll bounce that looks janky on Android */
+  overscroll-behavior:none;
+  /* Crisp rendering */
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  /* Only transition color, not background to reduce paint */
+  transition:color var(--t);
+}
+
+/* Remove tap highlight on Android Chrome */
+*{-webkit-tap-highlight-color:transparent}
+
+/* Hyperlink reset for SPA routing */
+a{text-decoration:none;color:inherit}
+
+/* Scrollbar — hidden on mobile naturally */
+::-webkit-scrollbar{width:5px;height:5px}
+::-webkit-scrollbar-thumb{background:var(--bg4);border-radius:99px}
+@media(max-width:768px){::-webkit-scrollbar{width:0;height:0}}
